@@ -1,0 +1,106 @@
+obj_id: vcs-snow-1f6d9e18
+model:
+  name: vcs-snow
+  model_tables:
+  - name: ORDERS
+    obj_id: ORDERS-2fd3bd3c
+  columns:
+  - name: Count Drink Items
+    column_id: ORDERS::COUNT_DRINK_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Count Food Items
+    column_id: ORDERS::COUNT_FOOD_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Count Items
+    column_id: ORDERS::COUNT_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Is Drink Order
+    column_id: ORDERS::IS_DRINK_ORDER
+    properties:
+      column_type: ATTRIBUTE
+  - name: Is First Order
+    column_id: ORDERS::IS_FIRST_ORDER
+    properties:
+      column_type: ATTRIBUTE
+  - name: Location Name
+    column_id: ORDERS::LOCATION_NAME
+    properties:
+      column_type: ATTRIBUTE
+  - name: Order Cost
+    description: sbdjbbsdc
+    column_id: ORDERS::ORDER_COST
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Customer Id
+    column_id: ORDERS::CUSTOMER_ID
+    properties:
+      column_type: ATTRIBUTE
+  - name: Customer Order Index
+    column_id: ORDERS::CUSTOMER_ORDER_INDEX
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Is Food Order
+    column_id: ORDERS::IS_FOOD_ORDER
+    properties:
+      column_type: ATTRIBUTE
+  - name: Location Id
+    column_id: ORDERS::LOCATION_ID
+    properties:
+      column_type: ATTRIBUTE
+  - name: Order Id
+    column_id: ORDERS::ORDER_ID
+    properties:
+      column_type: ATTRIBUTE
+  - name: Order Total
+    column_id: ORDERS::ORDER_TOTAL
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Subtotal
+    column_id: ORDERS::SUBTOTAL
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Ordered At
+    column_id: ORDERS::ORDERED_AT
+    properties:
+      column_type: ATTRIBUTE
+      index_type: DONT_INDEX
+  - name: Subtotal Drink Items
+    column_id: ORDERS::SUBTOTAL_DRINK_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Subtotal Food Items
+    column_id: ORDERS::SUBTOTAL_FOOD_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Tax Paid
+    column_id: ORDERS::TAX_PAID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  properties:
+    is_bypass_rls: false
+    join_progressive: true
+    spotter_config:
+      is_spotter_enabled: true

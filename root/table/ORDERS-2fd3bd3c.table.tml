@@ -1,0 +1,142 @@
+obj_id: ORDERS-2fd3bd3c
+table:
+  name: ORDERS
+  db: DEMO_DB
+  schema: DBT_DEMO_CURTIS
+  db_table: ORDERS
+  connection:
+    name: vcs-test
+    obj_id: vcs-test-59f442b2
+  columns:
+  - name: LOCATION_ID
+    db_column_name: LOCATION_ID
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: ORDER_ID
+    db_column_name: ORDER_ID
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: CUSTOMER_ID
+    db_column_name: CUSTOMER_ID
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: ORDER_TOTAL
+    db_column_name: ORDER_TOTAL
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: TAX_PAID
+    db_column_name: TAX_PAID
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: ORDERED_AT
+    db_column_name: ORDERED_AT
+    properties:
+      column_type: ATTRIBUTE
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DATE_TIME
+  - name: COUNT_FOOD_ITEMS
+    db_column_name: COUNT_FOOD_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: INT64
+  - name: COUNT_DRINK_ITEMS
+    db_column_name: COUNT_DRINK_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: INT64
+  - name: COUNT_ITEMS
+    db_column_name: COUNT_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: INT64
+  - name: SUBTOTAL_DRINK_ITEMS
+    db_column_name: SUBTOTAL_DRINK_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: SUBTOTAL_FOOD_ITEMS
+    db_column_name: SUBTOTAL_FOOD_ITEMS
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: SUBTOTAL
+    db_column_name: SUBTOTAL
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: ORDER_COST
+    db_column_name: ORDER_COST
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: DOUBLE
+  - name: CUSTOMER_ORDER_INDEX
+    db_column_name: CUSTOMER_ORDER_INDEX
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+    db_column_properties:
+      data_type: INT64
+  - name: LOCATION_NAME
+    db_column_name: LOCATION_NAME
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: IS_FIRST_ORDER
+    db_column_name: IS_FIRST_ORDER
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: BOOL
+  - name: IS_FOOD_ORDER
+    db_column_name: IS_FOOD_ORDER
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: BOOL
+  - name: IS_DRINK_ORDER
+    db_column_name: IS_DRINK_ORDER
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: BOOL
+  properties:
+    spotter_config:
+      is_spotter_enabled: true

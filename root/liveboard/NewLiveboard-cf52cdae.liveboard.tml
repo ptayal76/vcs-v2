@@ -1,0 +1,946 @@
+obj_id: NewLiveboard-cf52cdae
+liveboard:
+  name: Order Performance Overview
+  description: "A comprehensive view of order performance from the vcs-snow data source, covering revenue and cost KPIs, monthly trends, and location-level breakdowns."
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Monthly Order Total Trend
+      description: Total order value by month
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "[Order Total] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Total Order Total
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Order Total
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Total Order Total
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Total Order Total
+        axis_configs:
+        - x:
+          - Month(Ordered At)
+          "y":
+          - Total Order Total
+        client_state: ""
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"column_id\": \"Total Order Total\",\"properties\": {\"color\": \"#5b8db8\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: bd10fda8-18d3-4919-9000-f397474d3643
+  - id: Viz_2
+    answer:
+      name: Monthly Unique Customer Count
+      description: Distinct customers by order month
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "unique count [Customer Id] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Unique Number of Customer Id
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Unique Number of Customer Id
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Unique Number of Customer Id
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Unique Number of Customer Id
+        axis_configs:
+        - x:
+          - Month(Ordered At)
+          "y":
+          - Unique Number of Customer Id
+        client_state: ""
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"column_id\": \"Unique Number of Customer Id\",\"properties\": {\"color\": \"#3d9b8e\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: d2e25cbb-5fc4-44cf-b1c8-a8f5d46ded06
+  - id: Viz_3
+    answer:
+      name: Monthly Unique Order Count
+      description: Distinct orders counted by month.
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "unique count [Order Id] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Unique Number of Order Id
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Unique Number of Order Id
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Unique Number of Order Id
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Unique Number of Order Id
+        axis_configs:
+        - x:
+          - Month(Ordered At)
+          "y":
+          - Unique Number of Order Id
+        client_state: ""
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"column_id\": \"Unique Number of Order Id\",\"properties\": {\"color\": \"#5b7fa6\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 24fb0a41-1d32-4182-bbdf-c763313d8652
+  - id: Viz_4
+    answer:
+      name: Monthly Order Cost Trend
+      description: Total order cost by month
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "sum [Order Cost] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Total Order Cost
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Order Cost
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Total Order Cost
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Total Order Cost
+        axis_configs:
+        - x:
+          - Month(Ordered At)
+          "y":
+          - Total Order Cost
+        client_state: ""
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"column_id\": \"Total Order Cost\",\"properties\": {\"color\": \"#52a5bc\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 80edf677-70a4-40ae-a039-c6a77ef30dd0
+  - id: Viz_5
+    answer:
+      name: Monthly Order Total vs Cost
+      description: Monthly order revenue and cost trends
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "sum [Order Total] sum [Order Cost] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Total Order Cost
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Total Order Total
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Order Cost
+          headline_aggregation: SUM
+        - column_id: Total Order Total
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Total Order Total
+        - Total Order Cost
+        client_state: ""
+      chart:
+        type: ADVANCED_LINE_COLUMN
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Total Order Cost
+        - column_id: Total Order Total
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Month(Ordered At)
+            mode: AXIS_DRIVEN
+          - key: y-axis-column
+            axes:
+            - type: MERGED
+              columns:
+              - Total Order Total
+            mode: AXIS_DRIVEN
+          - key: y-axis-line
+            axes:
+            - type: MERGED
+              columns:
+              - Total Order Cost
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"data_label_properties\": {\"all_labels\": true},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Month(Ordered At)\"],\"properties\": {\"is_name_visible\": false}},{\"linked_columns\": [\"Total Order Cost\"],\"properties\": {\"is_name_visible\": false}},{\"linked_columns\": [\"Total Order Total\"],\"properties\": {\"is_name_visible\": false}}],\"column_properties\": [{\"column_id\": \"Total Order Total\",\"properties\": {\"color\": \"#5b8db8\"}},{\"column_id\": \"Total Order Cost\",\"properties\": {\"color\": \"#3d9b8e\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 6dc0ac0b-d2fd-4b3f-bcd5-1395b61c57ef
+  - id: Viz_6
+    answer:
+      name: Monthly Food vs Drink Subtotals
+      description: Monthly food and drink subtotals
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "sum [Subtotal Food Items] sum [Subtotal Drink Items] [Ordered At].monthly"
+      answer_columns:
+      - name: Month(Ordered At)
+      - name: Total Subtotal Drink Items
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Total Subtotal Food Items
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Ordered At)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Subtotal Drink Items
+          headline_aggregation: SUM
+        - column_id: Total Subtotal Food Items
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Ordered At)
+        - Total Subtotal Food Items
+        - Total Subtotal Drink Items
+        client_state: ""
+      chart:
+        type: ADVANCED_STACKED_COLUMN
+        chart_columns:
+        - column_id: Month(Ordered At)
+        - column_id: Total Subtotal Drink Items
+        - column_id: Total Subtotal Food Items
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Month(Ordered At)
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: MERGED
+              columns:
+              - Total Subtotal Food Items
+              - Total Subtotal Drink Items
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"color_palette\": {\"colors\": [\"#c5d9ec\",\"#8fb6d6\",\"#5b8db8\",\"#3a6a92\",\"#234a6b\",\"#b8e0da\",\"#76c0b7\",\"#3d9b8e\",\"#267871\",\"#145952\",\"#cdd4ef\",\"#9aacdd\",\"#6b7fc4\",\"#48599e\",\"#2e3b78\",\"#bde4ef\",\"#80c9d9\",\"#52a5bc\",\"#337e96\",\"#1d5a6e\",\"#c0d0e0\",\"#8aabc4\",\"#5b7fa6\",\"#3d5e82\",\"#253f60\",\"#b8ddd5\",\"#78bab0\",\"#4a9e8a\",\"#2e7b6a\",\"#1a5849\",\"#d0d8f0\",\"#a5b5e0\",\"#7b8ec8\",\"#556aaa\",\"#364a86\",\"#cdd0e6\",\"#9ba3cc\",\"#6870a8\",\"#4a5088\",\"#2f3368\"]}},\"data_label_properties\": {\"stack_labels_properties\": {\"is_visible\": true},\"column_data_label_properties\": [{\"column_id\": \"Total Subtotal Drink Items\",\"properties\": {\"is_visible\": false}},{\"column_id\": \"Total Subtotal Food Items\",\"properties\": {\"is_visible\": false}}]},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Month(Ordered At)\"],\"properties\": {\"is_name_visible\": false}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 74b14b7b-0a73-4825-87c8-082975fc33fb
+  - id: Viz_7
+    answer:
+      name: Order Total by Location
+      description: Total orders across each location.
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "[Order Total] [Location Name]"
+      answer_columns:
+      - name: Location Name
+      - name: Total Order Total
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Location Name
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Order Total
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Location Name
+        - Total Order Total
+        client_state: ""
+      chart:
+        type: ADVANCED_BAR
+        chart_columns:
+        - column_id: Location Name
+        - column_id: Total Order Total
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Location Name
+            mode: AXIS_DRIVEN
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Total Order Total
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"show_legend\": false},\"data_label_properties\": {\"all_labels\": true},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Location Name\"],\"properties\": {\"is_name_visible\": false}},{\"linked_columns\": [\"Total Order Total\"],\"properties\": {\"is_name_visible\": false}}],\"column_properties\": [{\"column_id\": \"Total Order Total\",\"properties\": {\"color\": \"#5b8db8\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: d3395c39-221b-4941-8fe8-fbe399b264e4
+  - id: Viz_8
+    answer:
+      name: Order Totals by Location and Weekday
+      description: Order totals across locations by weekday
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "[Order Total] [Ordered At].'day of week' [Location Name]"
+      answer_columns:
+      - name: Day of Week(Ordered At)
+      - name: Location Name
+      - name: Total Order Total
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Day of Week(Ordered At)
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Location Name
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Order Total
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Day of Week(Ordered At)
+        - Location Name
+        - Total Order Total
+        client_state: ""
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"columnId\": \"Total Order Total\",\"columnProperty\": {\"conditionalFormatting\": {\"rows\": [{\"operator\": \"IS_NOT_NULL\",\"backgroundFormatType\": \"SOLID\",\"solidBackgroundAttrs\": {\"color\": \"#DDEEF7\"},\"comparisonType\": \"VALUE_BASED\",\"lhsColumnId\": \"Total Order Total\"}]}}}],\"display_properties\": {\"table_theme\": \"ZEBRA\",\"table_content_density\": \"COMPACT\"}}}"
+      chart:
+        type: ADVANCED_HEATMAP
+        chart_columns:
+        - column_id: Day of Week(Ordered At)
+        - column_id: Location Name
+        - column_id: Total Order Total
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Day of Week(Ordered At)
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Location Name
+            mode: AXIS_DRIVEN
+          - key: value
+            axes:
+            - type: FLAT
+              column: Total Order Total
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+      display_mode: TABLE_MODE
+    viz_guid: dc1ad7ad-6256-4701-b217-f02a5e408bff
+  - id: Viz_9
+    answer:
+      name: Order Count by First Order
+      description: Order count split by first order
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "count [Order Id] [Is First Order]"
+      answer_columns:
+      - name: Is First Order
+      - name: Number of Order Id
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Is First Order
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Number of Order Id
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Is First Order
+        - Number of Order Id
+        client_state: ""
+      chart:
+        type: ADVANCED_DONUT
+        chart_columns:
+        - column_id: Is First Order
+        - column_id: Number of Order Id
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Is First Order
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Number of Order Id
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"color_palette\": {\"colors\": [\"#c5d9ec\",\"#8fb6d6\",\"#5b8db8\",\"#3a6a92\",\"#234a6b\",\"#b8e0da\",\"#76c0b7\",\"#3d9b8e\",\"#267871\",\"#145952\",\"#cdd4ef\",\"#9aacdd\",\"#6b7fc4\",\"#48599e\",\"#2e3b78\",\"#bde4ef\",\"#80c9d9\",\"#52a5bc\",\"#337e96\",\"#1d5a6e\",\"#c0d0e0\",\"#8aabc4\",\"#5b7fa6\",\"#3d5e82\",\"#253f60\",\"#b8ddd5\",\"#78bab0\",\"#4a9e8a\",\"#2e7b6a\",\"#1a5849\",\"#d0d8f0\",\"#a5b5e0\",\"#7b8ec8\",\"#556aaa\",\"#364a86\",\"#cdd0e6\",\"#9ba3cc\",\"#6870a8\",\"#4a5088\",\"#2f3368\"]}}}}"
+      display_mode: CHART_MODE
+    viz_guid: 7aabf682-9d3a-4ded-85f0-c6a21ff04dba
+  - id: Viz_10
+    answer:
+      name: Average Food and Drink Items by Location
+      description: "Average food, drink items per location"
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "average [Count Food Items] average [Count Drink Items] [Location Name]"
+      answer_columns:
+      - name: Average Count Drink Items
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 1.0
+            toSeparateThousands: false
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Average Count Food Items
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 1.0
+            toSeparateThousands: false
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Location Name
+      table:
+        table_columns:
+        - column_id: Average Count Drink Items
+          headline_aggregation: TABLE_AGGR
+        - column_id: Average Count Food Items
+          headline_aggregation: TABLE_AGGR
+        - column_id: Location Name
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Location Name
+        - Average Count Food Items
+        - Average Count Drink Items
+        client_state: ""
+      chart:
+        type: ADVANCED_SCATTER
+        chart_columns:
+        - column_id: Average Count Drink Items
+        - column_id: Average Count Food Items
+        - column_id: Location Name
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Location Name
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: MERGED
+              columns:
+              - Average Count Food Items
+              - Average Count Drink Items
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"color_palette\": {\"colors\": [\"#c5d9ec\",\"#8fb6d6\",\"#5b8db8\",\"#3a6a92\",\"#234a6b\",\"#b8e0da\",\"#76c0b7\",\"#3d9b8e\",\"#267871\",\"#145952\",\"#cdd4ef\",\"#9aacdd\",\"#6b7fc4\",\"#48599e\",\"#2e3b78\",\"#bde4ef\",\"#80c9d9\",\"#52a5bc\",\"#337e96\",\"#1d5a6e\",\"#c0d0e0\",\"#8aabc4\",\"#5b7fa6\",\"#3d5e82\",\"#253f60\",\"#b8ddd5\",\"#78bab0\",\"#4a9e8a\",\"#2e7b6a\",\"#1a5849\",\"#d0d8f0\",\"#a5b5e0\",\"#7b8ec8\",\"#556aaa\",\"#364a86\",\"#cdd0e6\",\"#9ba3cc\",\"#6870a8\",\"#4a5088\",\"#2f3368\"]}},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Average Count Food Items\"],\"properties\": {\"is_name_visible\": true}},{\"linked_columns\": [\"Average Count Drink Items\"],\"properties\": {\"is_name_visible\": true}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 6ebf2449-7436-478d-a2e9-03e0d2af4581
+  - id: Viz_11
+    answer:
+      name: Top 10 Locations by Orders
+      description: "Order counts by location, food type"
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "top 10 [Is Food Order] [Location Name] count [Order Id] sort by count [Order Id]"
+      answer_columns:
+      - name: Is Food Order
+      - name: Location Name
+      - name: Number of Order Id
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Is Food Order
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Location Name
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Number of Order Id
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Is Food Order
+        - Location Name
+        - Number of Order Id
+        client_state: ""
+      chart:
+        type: ADVANCED_STACKED_BAR
+        chart_columns:
+        - column_id: Is Food Order
+        - column_id: Location Name
+        - column_id: Number of Order Id
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Number of Order Id
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Location Name
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"color_palette\": {\"colors\": [\"#c5d9ec\",\"#8fb6d6\",\"#5b8db8\",\"#3a6a92\",\"#234a6b\",\"#b8e0da\",\"#76c0b7\",\"#3d9b8e\",\"#267871\",\"#145952\",\"#cdd4ef\",\"#9aacdd\",\"#6b7fc4\",\"#48599e\",\"#2e3b78\",\"#bde4ef\",\"#80c9d9\",\"#52a5bc\",\"#337e96\",\"#1d5a6e\",\"#c0d0e0\",\"#8aabc4\",\"#5b7fa6\",\"#3d5e82\",\"#253f60\",\"#b8ddd5\",\"#78bab0\",\"#4a9e8a\",\"#2e7b6a\",\"#1a5849\",\"#d0d8f0\",\"#a5b5e0\",\"#7b8ec8\",\"#556aaa\",\"#364a86\",\"#cdd0e6\",\"#9ba3cc\",\"#6870a8\",\"#4a5088\",\"#2f3368\"]}},\"data_label_properties\": {\"stack_labels_properties\": {\"is_visible\": true},\"column_data_label_properties\": [{\"column_id\": \"Number of Order Id\",\"properties\": {\"is_visible\": false}}]},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Location Name\"],\"properties\": {\"is_name_visible\": false}},{\"linked_columns\": [\"Number of Order Id\"],\"properties\": {\"is_name_visible\": false}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 2fa3b829-3dae-44bd-8c9b-c4d74033e7c0
+  - id: Viz_12
+    answer:
+      name: Location Performance by Order Total
+      description: Location financial metrics ranked by revenue
+      tables:
+      - id: vcs-snow
+        name: vcs-snow
+        obj_id: vcs-snow-1f6d9e18
+      search_query: "[Order Total] [Subtotal] [Order Cost] [Tax Paid] [Count Items] unique count [Order Id] [Location Name] sort by [Order Total] descending"
+      answer_columns:
+      - name: Location Name
+      - name: Total Count Items
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Total Order Cost
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Total Order Total
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+        sort_info:
+          category: DEFAULT
+      - name: Total Subtotal
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Total Tax Paid
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: AUTO
+            decimals: 1.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      - name: Unique Number of Order Id
+        format:
+          category: NUMBER
+          numberFormatConfig:
+            unit: NONE
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: false
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Location Name
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Count Items
+          headline_aggregation: SUM
+        - column_id: Total Order Cost
+          headline_aggregation: SUM
+        - column_id: Total Order Total
+          headline_aggregation: SUM
+        - column_id: Total Subtotal
+          headline_aggregation: SUM
+        - column_id: Total Tax Paid
+          headline_aggregation: SUM
+        - column_id: Unique Number of Order Id
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Location Name
+        - Total Order Total
+        - Total Subtotal
+        - Total Order Cost
+        - Total Tax Paid
+        - Total Count Items
+        - Unique Number of Order Id
+        client_state: ""
+        viz_style: "{\"overrides\": {\"column_properties\": [{\"columnId\": \"Total Order Total\",\"columnProperty\": {\"conditionalFormatting\": {\"rows\": [{\"operator\": \"IS_NOT_NULL\",\"backgroundFormatType\": \"SOLID\",\"solidBackgroundAttrs\": {\"color\": \"#DDEEF7\"},\"comparisonType\": \"VALUE_BASED\",\"lhsColumnId\": \"Total Order Total\"}]}}}],\"display_properties\": {\"table_theme\": \"ZEBRA\",\"table_content_density\": \"COMPACT\"}}}"
+      chart:
+        type: ADVANCED_PIVOT_TABLE
+        chart_columns:
+        - column_id: Location Name
+        - column_id: Measure names
+          type: MEASURE_NAMES
+        - column_id: Total Count Items
+        - column_id: Total Order Cost
+        - column_id: Total Order Total
+        - column_id: Total Subtotal
+        - column_id: Total Tax Paid
+        - column_id: Unique Number of Order Id
+        client_state: ""
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: rows
+            columns:
+            - Location Name
+            mode: COLUMN_DRIVEN
+          - key: values
+            columns:
+            - Total Order Total
+            - Total Subtotal
+            - Total Order Cost
+            - Total Tax Paid
+            - Total Count Items
+            - Unique Number of Order Id
+            mode: COLUMN_DRIVEN
+          - key: columns
+            columns:
+            - Measure names
+            mode: COLUMN_DRIVEN
+          - key: split-by-color
+            mode: COLUMN_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+      display_mode: TABLE_MODE
+    viz_guid: bb657098-f5eb-496e-8877-49578a0ff611
+  groups:
+  - id: Group_1
+    name: Key Metrics
+    description: Core monthly order and customer KPIs
+    visualizations:
+    - Viz_1
+    - Viz_2
+    - Viz_3
+    - Viz_4
+    group_guid: cb733bbe-cd4e-4a1f-b1cf-d5275bc1b1cd
+  - id: Group_2
+    name: Monthly Trends
+    description: "Revenue, cost, and product mix over time"
+    visualizations:
+    - Viz_5
+    - Viz_6
+    group_guid: 9a5b0c24-dd5f-4f3e-8976-2c53cfd2cfdf
+  - id: Group_3
+    name: Location Performance
+    description: Revenue and order breakdowns by location
+    visualizations:
+    - Viz_7
+    - Viz_11
+    - Viz_8
+    - Viz_10
+    group_guid: 04655de3-45ef-458d-a90c-2885e830c4e3
+  - id: Group_4
+    name: Order Insights & Detail
+    description: Customer status and location-level detail
+    visualizations:
+    - Viz_9
+    - Viz_12
+    group_guid: ad2a2105-ee10-4807-aa06-9b73d7751722
+  layout:
+    tabs:
+    - name: Overview
+      description: Key metrics and monthly trends
+      tiles:
+      - visualization_id: Group_1
+        x: 0
+        "y": 0
+        height: 7
+        width: 12
+      - visualization_id: Group_2
+        x: 0
+        "y": 7
+        height: 9
+        width: 12
+      id: 0723afe4-c8e4-4867-9b58-1b1bed0ab267
+      group_layouts:
+      - id: Group_1
+        tiles:
+        - visualization_id: Viz_1
+          x: 0
+          "y": 0
+          height: 7
+          width: 3
+        - visualization_id: Viz_2
+          x: 3
+          "y": 0
+          height: 7
+          width: 3
+        - visualization_id: Viz_3
+          x: 6
+          "y": 0
+          height: 7
+          width: 3
+        - visualization_id: Viz_4
+          x: 9
+          "y": 0
+          height: 7
+          width: 3
+      - id: Group_2
+        tiles:
+        - visualization_id: Viz_5
+          x: 0
+          "y": 0
+          height: 9
+          width: 6
+        - visualization_id: Viz_6
+          x: 6
+          "y": 0
+          height: 9
+          width: 6
+    - name: Locations
+      description: Location breakdowns and detail
+      tiles:
+      - visualization_id: Group_3
+        x: 0
+        "y": 0
+        height: 18
+        width: 12
+      - visualization_id: Group_4
+        x: 0
+        "y": 18
+        height: 9
+        width: 12
+      id: efaffbcb-9418-4725-b9cb-3866e2d0c696
+      group_layouts:
+      - id: Group_3
+        tiles:
+        - visualization_id: Viz_7
+          x: 0
+          "y": 0
+          height: 9
+          width: 6
+        - visualization_id: Viz_11
+          x: 6
+          "y": 0
+          height: 9
+          width: 6
+        - visualization_id: Viz_8
+          x: 0
+          "y": 9
+          height: 9
+          width: 6
+        - visualization_id: Viz_10
+          x: 6
+          "y": 9
+          height: 9
+          width: 6
+      - id: Group_4
+        tiles:
+        - visualization_id: Viz_9
+          x: 0
+          "y": 0
+          height: 9
+          width: 4
+        - visualization_id: Viz_12
+          x: 4
+          "y": 0
+          height: 9
+          width: 8
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_C
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "true"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
+    - name: kpi_hero_font_size
+      value: M
+    overrides:
+    - object_id: Viz_2
+      style_properties:
+      - name: tile_kpi_color
+        value: TKS_M
+      - name: kpi_hero_font_size
+        value: L
+    - object_id: Viz_3
+      style_properties:
+      - name: tile_kpi_color
+        value: TKS_L
+      - name: kpi_hero_font_size
+        value: L
+    - object_id: Viz_1
+      style_properties:
+      - name: tile_kpi_color
+        value: TKS_K
+      - name: kpi_hero_font_size
+        value: L
+    - object_id: Viz_4
+      style_properties:
+      - name: tile_kpi_color
+        value: TKS_N
+      - name: kpi_hero_font_size
+        value: L
