@@ -1,0 +1,2278 @@
+obj_id: AIandBISystemLiveboard-3aaaf8ed
+liveboard:
+  name: Copy of AI and BI System Liveboard
+  description: The Liveboard showcases usage and adoption metrics. The datasource powering the Liveboard is QueryStats.
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Monthly Active Users
+      description: Last Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].'last month'"
+      answer_columns:
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"3191a12c-7fbe-470d-9a88-fa83ff6871a7\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"09051c65-8781-41cc-a862-28d69e579a09\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: eee59836-3f8d-4843-8a25-e8298e8e2bbc
+    obj_id: MonthlyActiveUsers-eee59836
+  - id: Viz_2
+    answer:
+      name: Total Active Users
+      description: All Time
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID]"
+      answer_columns:
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"13e88647-34d1-4477-971e-ce2ecc671b11\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"bd0a4030-e490-45b5-aae4-cc7ca2cbe9b3\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 74e6f79f-2968-4ca6-8a51-8ff200ccb9f1
+    obj_id: TotalActiveUsers-74e6f79f
+  - id: Viz_3
+    answer:
+      name: Annual Active Users
+      description: Last Year
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].'last year'"
+      answer_columns:
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"3dd44b24-6183-474d-8cfe-195ac91e34cb\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"ce4918df-b4f6-433d-a9d6-44893becda82\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 226ef3e7-dc4b-4206-b4fe-8bfb1e4fc3cf
+    obj_id: AnnualActiveUsers-226ef3e7
+  - id: Viz_4
+    answer:
+      name: Quarterly Active Users
+      description: Last Quarter
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].'last quarter'"
+      answer_columns:
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"20848b1e-b9fd-40e1-a8cf-0bfb2cc97b8b\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"1f004672-caae-4f03-952f-509a1ab0b39b\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 308497d1-0b87-4499-bdbd-ae85df8fd3c5
+    obj_id: QuarterlyActiveUsers-308497d1
+  - id: Viz_5
+    answer:
+      name: Hourly Active Query Users
+      description: Per Day of Week in Filtered Range
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] by [TS Query Start Time].'day of week' by [TS Query Start Time].'hour of day' sort by [TS Query Start Time] [TS Query Start Time].'day of week' descending"
+      answer_columns:
+      - name: Day of Week(TS Query Start Time)
+        sort_info:
+          category: DEFAULT
+      - name: HOUR_OF_DAY(TS Query Start Time)
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Day of Week(TS Query Start Time)
+          show_headline: false
+        - column_id: HOUR_OF_DAY(TS Query Start Time)
+          show_headline: false
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Day of Week(TS Query Start Time)
+        - HOUR_OF_DAY(TS Query Start Time)
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_AREA
+        chart_columns:
+        - column_id: Day of Week(TS Query Start Time)
+        - column_id: HOUR_OF_DAY(TS Query Start Time)
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - x:
+          - HOUR_OF_DAY(TS Query Start Time)
+          "y":
+          - Unique Number of User ID
+          color:
+          - Day of Week(TS Query Start Time)
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"showStackedLabels\": false,\"allLabels\": false,\"legendPosition\": \"TOP_LEGEND\"},\"columnProperties\": [{\"columnId\": \"Day of Week(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"HOUR_OF_DAY(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {\"dataLabels\": false}}],\"axisProperties\": [{\"id\": \"60c8e902-f0ae-4de5-a370-02c7adc47517\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"4337f6c0-bdaa-4ba7-9ce5-45b6c8bc7c5d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"HOUR_OF_DAY(TS Query Start Time)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"monday\",\"color\": \"#06BF7F\"},{\"serieName\": \"tuesday\",\"color\": \"#FCD977\"},{\"serieName\": \"wednesday\",\"color\": \"#FCC838\"},{\"serieName\": \"thursday\",\"color\": \"#f36775\"},{\"serieName\": \"friday\",\"color\": \"#F04152\"},{\"serieName\": \"saturday\",\"color\": \"#5891f3\"},{\"serieName\": \"sunday\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 053026df-6ecc-4d1a-b208-04b2ae913d34
+    obj_id: HourlyActiveQueryUsers-053026df
+  - id: Viz_6
+    answer:
+      name: Weekly Active Users
+      description: Last Week
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].'last week'"
+      answer_columns:
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"72e3ed54-c8ef-4b12-9853-6d22fda17dc1\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"116b657a-b07e-47a3-ae6c-47ddf69e770d\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: cd9a8ab5-4112-4fa8-b041-988a5ebb2db2
+    obj_id: WeeklyActiveUsers-cd9a8ab5
+  - id: Viz_7
+    answer:
+      name: Top 20 Models
+      description: By Usage and Number of Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [Impressions] [Model] top 20 [Model] != [Model].{empty} [Model].{null} [Active Users]"
+      answer_columns:
+      - name: Active Users
+      - name: Impressions
+      - name: Model
+      table:
+        table_columns:
+        - column_id: Active Users
+          show_headline: false
+        - column_id: Impressions
+          show_headline: false
+        - column_id: Model
+          show_headline: false
+        ordered_column_ids:
+        - Model
+        - Impressions
+        - Active Users
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: TREEMAP
+        chart_columns:
+        - column_id: Active Users
+        - column_id: Impressions
+        - column_id: Model
+        axis_configs:
+        - x:
+          - Model
+          "y":
+          - Active Users
+          size: Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"markersEnabled\": true,\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Model\",\"columnProperty\": {\"dataLabels\": true,\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Active Users\",\"columnProperty\": {\"dataLabels\": true,\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Impressions\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"570a1848-c011-4fc8-bf71-00893a960a02\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Active Users\"],\"isOpposite\": false}},{\"id\": \"b4530172-ecb7-4f44-b86d-eb4be9b4511b\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Model\"]}}],\"systemSeriesColors\": [{\"serieName\": \"85e7bc5b-81e6-4852-b6d3-c1c8770233e3\",\"color\": \"#F04152\"},{\"serieName\": \"{null}\",\"color\": \"#47515F\"},{\"serieName\": \"{empty}\",\"color\": \"#BEC6D0\"},{\"serieName\": \"(sample) retail - apparel\",\"color\": \"#747E8C\"},{\"serieName\": \"ag - car\",\"color\": \"#FFA97E\"},{\"serieName\": \"activity and churn\",\"color\": \"#C26232\"},{\"serieName\": \"adoption metrics\",\"color\": \"#FFCCB3\"},{\"serieName\": \"australian property sales\",\"color\": \"#FF8142\"},{\"serieName\": \"car prices\",\"color\": \"#B094F8\"},{\"serieName\": \"cars sales\",\"color\": \"#6A4ABA\"},{\"serieName\": \"dunder mifflin multi timezone\",\"color\": \"#D1C0FB\"},{\"serieName\": \"dunder mifflin sales\",\"color\": \"#8C62F5\"},{\"serieName\": \"dunder mifflin sales & inventory\",\"color\": \"#56D3A8\"},{\"serieName\": \"gtm\",\"color\": \"#049160\"},{\"serieName\": \"gtm  waterfall\",\"color\": \"#9BE5CB\"},{\"serieName\": \"gtm community knowledge articles\",\"color\": \"#06BF7F\"},{\"serieName\": \"golden_ws\",\"color\": \"#FCD977\"},{\"serieName\": \"holiday work calendar ws\",\"color\": \"#BF982A\"},{\"serieName\": \"product usage\",\"color\": \"#FDE9AF\"},{\"serieName\": \"production atlas node stats\",\"color\": \"#FCC838\"},{\"serieName\": \"sfdc survey\",\"color\": \"#f36775\"},{\"serieName\": \"ts: bi server\",\"color\": \"#c03442\"},{\"serieName\": \"ts: query stats worksheet\",\"color\": \"#f68d97\"},{\"serieName\": \"ts: spotter analytics\",\"color\": \"#F04152\"},{\"serieName\": \"tekion demo ws\",\"color\": \"#5891f3\"},{\"serieName\": \"[ag] embrace query stats ws\",\"color\": \"#255ec0\"},{\"serieName\": \"krishna's insurance model\",\"color\": \"#82acf6\"},{\"serieName\": \"nikhil_ws\",\"color\": \"#2E75F0\"},{\"serieName\": \"gtm callhome stats\",\"color\": \"#47515F\"},{\"serieName\": \"ts: ai and bi stats (beta)\",\"color\": \"#747E8C\"},{\"serieName\": \"cortex analyst demo\",\"color\": \"#422E75\"},{\"serieName\": \"slapfive\",\"color\": \"#56D3A8\"},{\"serieName\": \"acm model\",\"color\": \"#049160\"},{\"serieName\": \"banking without formulas\",\"color\": \"#9BE5CB\"},{\"serieName\": \"mixpanel daily events\",\"color\": \"#785F1A\"},{\"serieName\": \"[migration] gtm campaigns\",\"color\": \"#FCD977\"},{\"serieName\": \"gtm community\",\"color\": \"#BF982A\"},{\"serieName\": \"sleep health & lifestyle\",\"color\": \"#FDE9AF\"},{\"serieName\": \"mobile network analysis\",\"color\": \"#FCC838\"},{\"serieName\": \"csm community points\",\"color\": \"#902731\"},{\"serieName\": \"gtm campaigns\",\"color\": \"#f36775\"},{\"serieName\": \"ts: insights created\",\"color\": \"#c03442\"},{\"serieName\": \"copy of test_dp\",\"color\": \"#f68d97\"},{\"serieName\": \"ws_golden\",\"color\": \"#F04152\"},{\"serieName\": \"thoughtspot u\",\"color\": \"#5891f3\"},{\"serieName\": \"gtm - sage enabled\",\"color\": \"#255ec0\"},{\"serieName\": \"gtm customer field operations\",\"color\": \"#82acf6\"},{\"serieName\": \"ts: embrace query worksheet\",\"color\": \"#2E75F0\"},{\"serieName\": \"ts: usage productivity\",\"color\": \"#721F27\"},{\"serieName\": \"ts: row count worksheet\",\"color\": \"#B6313E\"},{\"serieName\": \"sale-gbq\",\"color\": \"#2F3947\"},{\"serieName\": \"model-rs\",\"color\": \"#A2ACBA\"},{\"serieName\": \"titanic_ws\",\"color\": \"#47515F\"},{\"serieName\": \"ws-mzk\",\"color\": \"#BEC6D0\"},{\"serieName\": \"superstore\",\"color\": \"#747E8C\"},{\"serieName\": \"Active Users\",\"color\": \"#48d1e0\"}]}"
+        custom_visual_props: "{}"
+      display_mode: CHART_MODE
+    viz_guid: 89ddb8fa-6f32-4cda-a922-f6705c02f583
+    obj_id: Top20Models-89ddb8fa
+  - id: Viz_8
+    answer:
+      name: Liveboard Impressions
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Impressions] [Object Type] = 'liveboard' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Impressions
+      - name: Month(TS Query Start Time)
+      table:
+        table_columns:
+        - column_id: Impressions
+          show_headline: false
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Impressions
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Impressions
+        - column_id: Month(TS Query Start Time)
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"markersEnabled\": true,\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Impressions\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"91db86f3-5584-41d5-b370-beff57ea2af6\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Impressions\"],\"isOpposite\": false}},{\"id\": \"16701ef1-bc46-4e59-83f7-b2b33c5a88ee\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Impressions\",\"color\": \"#06BF7F\"}],\"systemSeriesColors\": [{\"serieName\": \"Impressions\",\"color\": \"#747E8C\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: db341424-e5ce-4e6e-9ecc-cedffb697453
+    obj_id: LiveboardImpressions-db341424
+  - id: Viz_9
+    answer:
+      name: Top 10 User Champions
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Leaderboard Rank
+        name: Leaderboard Rank
+        expr: "rank ( [formula_Leaderboard Score] , 'desc' )"
+        properties:
+          column_type: ATTRIBUTE
+        was_auto_generated: false
+      - id: formula_Leaderboard Score
+        name: Leaderboard Score
+        expr: "0 + ( [formula_Searches (5x)] * 5 ) + ( [formula_Answers (3x)] * 3 ) + ( [formula_Liveboards (1x)] * 1 ) + ( [formula_Data exports (-5x)] * - 5 ) + ( [formula_Spotter (6x)] * 6 ) + ( [formula_Drill Down (2x)] * 2 ) + ( [formula_KPI Monitor (2x)] * 2 )"
+        was_auto_generated: false
+      - id: formula_Answers (3x)
+        name: Answers (3x)
+        expr: "unique_count_if ( [Object Type] = 'answer' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Data exports (-5x)
+        name: Data exports (-5x)
+        expr: "unique_count_if ( [User Action] = 'download' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Drill Down (2x)
+        name: Drill Down (2x)
+        expr: "unique_count_if ( [User Action] = 'drill_down' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_KPI Monitor (2x)
+        name: KPI Monitor (2x)
+        expr: "unique_count_if ( [User Action] = 'kpi_monitor' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Liveboards (1x)
+        name: Liveboards (1x)
+        expr: "unique_count_if ( [Object Type] = 'liveboard' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Searches (5x)
+        name: Searches (5x)
+        expr: "unique_count_if ( [User Action] = 'search_data' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Spotter (6x)
+        name: Spotter (6x)
+        expr: "unique_count_if ( [User Action] = 'spotter' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[User] top 10 [formula_Leaderboard Score] [User] != [User].{empty} [User].{null}"
+      answer_columns:
+      - name: Leaderboard Score
+      - name: User
+      table:
+        table_columns:
+        - column_id: Leaderboard Score
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Leaderboard Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"orderedColumnIds\": [\"User\"]}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Leaderboard Score
+        - column_id: User
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Leaderboard Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Leaderboard Score\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"58fc45b1-e798-47d0-b369-95ff1d9977ab\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Leaderboard Score\"],\"isOpposite\": false}},{\"id\": \"91f2ef6a-9855-4e51-81cb-bd7e87bd190d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}],\"seriesColors\": [{\"serieName\": \"0717f82b-d46a-4bde-ac41-2c025ce80948\",\"color\": \"#747E8C\"},{\"serieName\": \"7e9e873d-7491-4e89-abc7-499952952b46\",\"color\": \"#FCC838\"},{\"serieName\": \"c73ba3db-7b98-4ee2-9e7c-4b9b65552a37\",\"color\": \"#48D1E0\"},{\"serieName\": \"f11301b7-373a-4ab1-abb1-08a3d90236c3\",\"color\": \"#2E75F0\"},{\"serieName\": \"Leaderboard Score\",\"color\": \"#56D3A8\"}],\"systemSeriesColors\": [{\"serieName\": \"0717f82b-d46a-4bde-ac41-2c025ce80948\",\"color\": \"#747E8C\"},{\"serieName\": \"7e9e873d-7491-4e89-abc7-499952952b46\",\"color\": \"#FCC838\"},{\"serieName\": \"c73ba3db-7b98-4ee2-9e7c-4b9b65552a37\",\"color\": \"#48D1E0\"},{\"serieName\": \"f11301b7-373a-4ab1-abb1-08a3d90236c3\",\"color\": \"#2E75F0\"},{\"serieName\": \"Leaderboard Score\",\"color\": \"#06BF7F\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 1d83a9be-57d4-44cd-b620-0f85e0957669
+    obj_id: Top10UserChampions-1d83a9be
+  - id: Viz_10
+    answer:
+      name: Top 10 Liveboard Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Object Type] = 'liveboard' top 10 [User] [Impressions]"
+      answer_columns:
+      - name: Impressions
+      - name: User
+      table:
+        table_columns:
+        - column_id: Impressions
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Impressions
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Impressions
+        - column_id: User
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Impressions\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"131fc1a1-a358-4188-8f34-b94db6f8e8e7\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Impressions\"],\"isOpposite\": false}},{\"id\": \"e91598af-4a72-43d7-b802-467649e4059b\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}],\"seriesColors\": [{\"serieName\": \"fa7a5e18-5cc5-4edb-9260-b35aad577dfe\",\"color\": \"#B094F8\"}],\"systemSeriesColors\": [{\"serieName\": \"fa7a5e18-5cc5-4edb-9260-b35aad577dfe\",\"color\": \"#B094F8\"},{\"serieName\": \"9a83830c-47f8-44fd-969a-222cf010c038\",\"color\": \"#747E8C\"},{\"serieName\": \"b4c3bda2-cee5-4462-afd8-0e591e16dac1\",\"color\": \"#48D1E0\"},{\"serieName\": \"Impressions\",\"color\": \"#06BF7F\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 41b56a53-87bf-4b4b-84d5-10c989061572
+    obj_id: Top10LiveboardUsers-41b56a53
+  - id: Viz_11
+    answer:
+      name: Top 50 Power User Engagement
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Day Touches
+        name: Day Touches
+        expr: "unique count ( day ( [TS Query Start Time] ) )"
+        was_auto_generated: false
+      - id: formula_User activity
+        name: User activity
+        expr: "count_if ( [User Action] != 'null' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[formula_Day Touches] [User] [formula_User activity] top 50 ranked by [formula_User activity]"
+      answer_columns:
+      - name: Day Touches
+      - name: User
+      - name: User activity
+      table:
+        table_columns:
+        - column_id: Day Touches
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        - column_id: User activity
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Day Touches
+        - User activity
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Day Touches\",\"columnProperty\": {}}]}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Day Touches
+        - column_id: User
+        - column_id: User activity
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Day Touches
+          - User activity
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"},\"showStackedLabels\": true,\"allLabels\": true,\"legendPosition\": \"TOP_LEGEND\"},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Day Touches\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"User activity\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"c5153e92-11e5-42c3-8487-0f1c28bfe1b6\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Day Touches\"],\"isOpposite\": false}},{\"id\": \"1f349a1e-f6fa-41fa-94fd-4b40b582dc3a\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"User activity\"],\"isOpposite\": true}},{\"id\": \"3925f4b1-a9be-462e-8eae-6f655cfb6a36\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Day Touches\",\"color\": \"#FCC838\"},{\"serieName\": \"774cbfaa-ae93-41d9-b503-c3f88c389d1a\",\"color\": \"#2E75F0\"},{\"serieName\": \"a37407d7-7907-47a0-a99f-0962ff1fe96f\",\"color\": \"#FCC838\"},{\"serieName\": \"User activity\",\"color\": \"#8C62F5\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 04fa8a0e-0e4d-44a8-83df-e77b36a1737c
+    obj_id: Top50PowerUserEngagement-04fa8a0e
+  - id: Viz_12
+    answer:
+      name: User Time Saved in Hours
+      description: Time Saved is defined as the Number of Activities *  Time Saved per Activity (adjust using the parameter above)
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Hours Saved
+        name: Hours Saved
+        expr: "( [formula_Billable Queries] * ifnull ( [Time Saved per activity ( in mins )] , 10 ) ) / 60"
+        was_auto_generated: false
+      - id: formula_Billable Queries
+        name: Billable Queries
+        expr: "unique_count_if ( [Is Billable] , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[formula_Billable Queries] [TS Query Start Time] [TS Query Start Time].'last 6 months' [TS Query Start Time].monthly [formula_Hours Saved] [User Action] [User Action].drill_down [User Action].explore [User Action].search_data [User Action].spotiq_auto_analyze [User Action].spotter"
+      answer_columns:
+      - name: Billable Queries
+        custom_name: Number of Activities
+        dynamic_title: Number of Activities
+      - name: Hours Saved
+      - name: Month(TS Query Start Time)
+      - name: User Action
+      table:
+        table_columns:
+        - column_id: Billable Queries
+          show_headline: false
+        - column_id: Hours Saved
+          show_headline: false
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: User Action
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - User Action
+        - Billable Queries
+        - Hours Saved
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Billable Queries\",\"columnProperty\": {}}]}"
+      chart:
+        type: STACKED_COLUMN
+        chart_columns:
+        - column_id: Billable Queries
+        - column_id: Hours Saved
+        - column_id: Month(TS Query Start Time)
+        - column_id: User Action
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Hours Saved
+          color:
+          - User Action
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"customProps\": \"{\\\"advancedProperties\\\":{\\\"tooltip\\\":{\\\"enabled\\\":true}}}\",\"dataFieldArea\": \"column\"},\"showStackedLabels\": true,\"allLabels\": true,\"legendPosition\": \"TOP_LEGEND\"},\"columnProperties\": [{\"columnId\": \"Billable Queries\",\"columnProperty\": {}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"User Action\",\"columnProperty\": {}},{\"columnId\": \"Hours Saved\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"4e996580-62a6-4acb-b770-ff8cc7bf7321\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Hours Saved\"],\"isOpposite\": false}},{\"id\": \"565c5310-0c35-4629-85d0-bf627fd98d6e\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"explore\",\"color\": \"#48D1E0\"},{\"serieName\": \"search_data\",\"color\": \"#2E75F0\"},{\"serieName\": \"drill_down\",\"color\": \"#06BF7F\"},{\"serieName\": \"spotter\",\"color\": \"#FCC838\"}],\"tooltipConfig\": {\"columnIds\": [\"User Action\",\"Month(TS Query Start Time)\",\"Billable Queries\",\"Hours Saved\"]}}"
+      display_mode: CHART_MODE
+    viz_guid: b9bf86e5-3049-40bb-a368-d5cd5d5ee834
+    obj_id: UserTimeSavedinHours-b9bf86e5
+  - id: Viz_13
+    answer:
+      name: Excellent Query Performance
+      description: '% Queries <1s'
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Result Cache
+        name: Result Cache
+        expr: "count_if ( [Query Latency (External)] < 1 , [ThoughtSpot Query ID] ) / count ( [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[formula_Result Cache] [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Result Cache
+        format:
+          category: PERCENTAGE
+          percentageFormatConfig:
+            decimals: 2.0
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Result Cache
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Result Cache
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Result Cache\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Result Cache
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Result Cache
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"chartSpecific\": {\"customProps\": \"{\\\"showLabel\\\":true,\\\"showComparison\\\":true,\\\"showSparkline\\\":true,\\\"showAnomalies\\\":true,\\\"showAnalyseChangeCta\\\":true,\\\"showBounds\\\":true,\\\"customCompare\\\":\\\"CUSTOM\\\",\\\"genericCompareValue\\\":\\\"1\\\"}\",\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Result Cache\",\"columnProperty\": {}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"820bbc0c-ed4f-4a3d-8528-2cf3b6372616\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Result Cache\"],\"isOpposite\": false}},{\"id\": \"850da40e-95f5-4937-b8c7-090bcb5580fb\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Result Cache\",\"color\": \"#06BF7F\"}],\"systemSeriesColors\": [{\"serieName\": \"Result Cache\",\"color\": \"#8C62F5\"}],\"customColorSelectorArray\": [\"#06BF7F\",\"#F04152\",\"#06BF7F\",\"#F04152\"]}"
+      display_mode: CHART_MODE
+    viz_guid: 68070059-c338-4096-a58d-c008756d8813
+    obj_id: ExcellentQueryPerformance-68070059
+  - id: Viz_14
+    answer:
+      name: Query Errors
+      description: "Per Month (exl. timeouts, database errors, etc)"
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Query Errors] [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Query Errors
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Query Errors
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Query Errors
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Query Errors
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Query Errors
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Query Errors\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"d2a93fd4-1dfb-4baa-8898-307b8fbd523b\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Query Errors\"],\"isOpposite\": false}},{\"id\": \"31292642-f345-4f2c-ac4c-9c7295b1682a\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"],\"name\": \"Month\"}}],\"seriesColors\": [{\"serieName\": \"Query Errors\",\"color\": \"#F04152\"}],\"systemSeriesColors\": [{\"serieName\": \"Query Errors\",\"color\": \"#8C62F5\"}],\"customColorSelectorArray\": [\"#F04152\",\"#06BF7F\",\"#F04152\",\"#06BF7F\"]}"
+      display_mode: CHART_MODE
+    viz_guid: 27d9e225-5a56-44ac-ae1c-f7b35cc1b84f
+    obj_id: QueryErrors-27d9e225
+  - id: Viz_15
+    answer:
+      name: Slow Query Performance
+      description: '% Queries > 30s'
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_User experience
+        name: User experience
+        expr: "count_if ( [Query Latency (External)] > 30 , [ThoughtSpot Query ID] ) / count ( [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[formula_User experience] [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: User experience
+        format:
+          category: PERCENTAGE
+          percentageFormatConfig:
+            decimals: 2.0
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: User experience
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - User experience
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"User experience\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: User experience
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - User experience
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"User experience\",\"columnProperty\": {}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"ac0e727d-c8a2-4144-bcb9-12d508038973\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"User experience\"],\"isOpposite\": false}},{\"id\": \"107c1a3d-065e-4936-82dd-772edf605fee\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"User experience\",\"color\": \"#F04152\"}],\"systemSeriesColors\": [{\"serieName\": \"User experience\",\"color\": \"#8C62F5\"}],\"customColorSelectorArray\": [\"#F04152\",\"#06BF7F\",\"#F04152\",\"#06BF7F\"]}"
+      display_mode: CHART_MODE
+    viz_guid: ac5b32b7-2c57-46b6-9444-45eaeaee512c
+    obj_id: SlowQueryPerformance-ac5b32b7
+  - id: Viz_16
+    answer:
+      name: Good Query Performance
+      description: '% Queries < 15s'
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Search Latency
+        name: Search Latency
+        expr: "count_if ( [Query Latency (External)] < 15 , [ThoughtSpot Query ID] ) / count ( [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[formula_Search Latency] [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Search Latency
+        format:
+          category: PERCENTAGE
+          percentageFormatConfig:
+            decimals: 2.0
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Search Latency
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Search Latency
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Search Latency\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Search Latency
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Search Latency
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Search Latency\",\"columnProperty\": {}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"a85ecd3c-cfd0-4a16-8e9d-72b299681327\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Search Latency\"],\"isOpposite\": false}},{\"id\": \"136f3cd9-ae96-43b3-bc5b-331df079d2bb\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Search Latency\",\"color\": \"#FCC838\"}],\"systemSeriesColors\": [{\"serieName\": \"Search Latency\",\"color\": \"#FF8142\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 99394863-8959-426a-8e14-90ac510d31b4
+    obj_id: GoodQueryPerformance-99394863
+  - id: Viz_17
+    answer:
+      name: Average Query Performance by User Action
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "average [Query Latency (External)] [User Action] [User Action].spotter [User Action].search_data [User Action].liveboard_view [User Action].spotiq_auto_analyze [User Action].apis\\' [User Action].kpi_monitor [User Action].drill_down [User Action].explore [User Action] != '{null}' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Average Query Latency (External)
+      - name: Month(TS Query Start Time)
+      - name: User Action
+      table:
+        table_columns:
+        - column_id: Average Query Latency (External)
+          show_headline: false
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: User Action
+          show_headline: false
+        ordered_column_ids:
+        - User Action
+        - Month(TS Query Start Time)
+        - Average Query Latency (External)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: LINE
+        chart_columns:
+        - column_id: Average Query Latency (External)
+        - column_id: Month(TS Query Start Time)
+        - column_id: User Action
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Average Query Latency (External)
+          color:
+          - User Action
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"visibleSeriesNames\": [\"answer_view\",\"drill_down\",\"explore\",\"kpi_monitor\",\"spotter\",\"search_data\",\"liveboard_view\",\"spotiq_auto_analyze\"],\"gridLines\": {\"xGridlineEnabled\": true,\"yGridlineEnabled\": true},\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true,\"legendPosition\": \"TOP_LEGEND\"},\"columnProperties\": [{\"columnId\": \"User Action\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Average Query Latency (External)\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"946c9da0-e45d-4280-b4e4-d2157c589390\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Average Query Latency (External)\"],\"isOpposite\": false}},{\"id\": \"1536778e-3a1e-4818-b4b0-dc8acee7cd88\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Average Query Latency (External)\",\"color\": \"#82DFE9\"}],\"systemSeriesColors\": [{\"serieName\": \"Average Query Latency (External)\",\"color\": \"#82DFE9\"},{\"serieName\": \"answer_view\",\"color\": \"#2E75F0\"},{\"serieName\": \"drill_down\",\"color\": \"#48D1E0\"},{\"serieName\": \"explore\",\"color\": \"#FCC838\"},{\"serieName\": \"kpi_monitor\",\"color\": \"#06BF7F\"},{\"serieName\": \"liveboard_view\",\"color\": \"#8C62F5\"},{\"serieName\": \"search_data\",\"color\": \"#FF8142\"},{\"serieName\": \"spotter\",\"color\": \"#ABC7F9\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: da04363a-9d1e-451a-9a9d-6932a457197c
+    obj_id: AverageQueryPerformancebyUserAction-da04363a
+  - id: Viz_18
+    viz_guid: f6b9cf12-a021-450e-bfa7-b1225597c6b8
+    note_tile:
+      html_parsed_string: "<h2 class=\"theme-module__editor-h2-spaced\"><u><span class=\"theme-module__editor-text-underline\" style=\"white-space: pre-wrap;\">Known Limitations</span></u></h2><p class=\"theme-module__editor-paragraph-spaced\"><br></p><p class=\"theme-module__editor-paragraph-spaced\" style=\"text-align: start;\"><b><strong class=\"theme-module__editor-text-bold\" style=\"font-weight: 700; white-space: pre-wrap;\">1/ </strong></b><i><b><strong class=\"theme-module__editor-text-bold theme-module__editor-text-italic\" style=\"font-weight: 700; white-space: pre-wrap;\">The liveboard does not report deprecated objects and API usage. This will be included in the later versions.</strong></b></i></p><p class=\"theme-module__editor-paragraph-spaced\" style=\"text-align: start;\"><b><strong class=\"theme-module__editor-text-bold\" style=\"font-weight: 700; white-space: pre-wrap;\">2/ </strong></b><i><b><strong class=\"theme-module__editor-text-bold theme-module__editor-text-italic\" style=\"font-weight: 700; white-space: pre-wrap;\">The liveboard reports active users based on query consumption alone</strong></b></i></p><p class=\"theme-module__editor-paragraph-spaced\" style=\"text-align: start;\"><i><b><strong class=\"theme-module__editor-text-bold theme-module__editor-text-italic\" style=\"font-weight: 700; white-space: pre-wrap;\">3/ The timezone for all time related parameters is PDT (GMT-7) by default.</strong></b></i></p><p class=\"theme-module__editor-paragraph-spaced\"><br></p><h2 class=\"theme-module__editor-h2-spaced\"><u><span class=\"theme-module__editor-text-underline\" style=\"white-space: pre-wrap;\">Data Sources</span></u></h2><p class=\"theme-module__editor-paragraph-spaced\"><br></p><p class=\"theme-module__editor-paragraph-spaced\"><b><strong class=\"theme-module__editor-text-bold\" style=\"font-weight: 700; white-space: pre-wrap;\">1/ Querystats</strong></b><span style=\"white-space: pre-wrap;\"> </span></p><p class=\"theme-module__editor-paragraph-spaced\"><i><em class=\"theme-module__editor-text-italic\" style=\"white-space: pre-wrap;\">Contains data related to billable query consumption for customers on the query-based consumption pricing model.</em></i></p><p class=\"theme-module__editor-paragraph-spaced\"><b><strong class=\"theme-module__editor-text-bold\" style=\"font-weight: 700; white-space: pre-wrap;\">2/ Atlas</strong></b><span style=\"white-space: pre-wrap;\"> </span></p><p class=\"theme-module__editor-paragraph-spaced\"><i><em class=\"theme-module__editor-text-italic\" style=\"white-space: pre-wrap;\">Contains data related to metadata information for customers on the query-based consumption pricing model.</em></i></p><p class=\"theme-module__editor-paragraph-spaced\" style=\"text-align: start;\"><b><strong class=\"theme-module__editor-text-bold\" style=\"font-weight: 700; white-space: pre-wrap;\">3/ ThoughtSpot Dependencies</strong></b><span style=\"white-space: pre-wrap;\"> </span></p><p class=\"theme-module__editor-paragraph-spaced\" style=\"text-align: start;\"><i><em class=\"theme-module__editor-text-italic\" style=\"white-space: pre-wrap;\">Objects which are can be created from Worksheets are considered as dependencies. (primarily these are Liveboards and Answers)</em></i></p><p class=\"theme-module__editor-paragraph-spaced\"><br></p><p class=\"theme-module__editor-paragraph-spaced\"><br></p><div class=\"pinboard-note-tile-module__noteTileBg editor-module__bgNode\" style=\"background-color: rgb(255, 255, 255);\"></div>"
+    obj_id: note_tile-f6b9cf12
+  - id: Viz_19
+    answer:
+      name: First Filtered Query Date
+      description: In Filtered Range
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Day
+        name: Day
+        expr: "date ( [TS Query Start Time] )"
+        was_auto_generated: false
+      search_query: "min [formula_Day]"
+      answer_columns:
+      - name: Minimum Day
+      table:
+        table_columns:
+        - column_id: Minimum Day
+          show_headline: false
+        ordered_column_ids:
+        - Minimum Day
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Minimum Day
+        axis_configs:
+        - "y":
+          - Minimum Day
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"e36e4af5-5e88-4b44-a70d-929af9915e77\",\"columnProperty\": {}},{\"columnId\": \"9b6a26c7-db0d-43af-b413-d06f83efef9b\",\"columnProperty\": {}},{\"columnId\": \"Minimum Day\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"a49918db-a07f-41da-bd96-6e73b5d68748\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Minimum Day\"],\"isOpposite\": false}},{\"id\": \"ae52a96f-1c63-49a3-bdf9-c5d68f34f773\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: fa055638-bf8d-4eb7-a544-3b325228c4c6
+    obj_id: FirstFilteredQueryDate-fa055638
+  - id: Viz_20
+    answer:
+      name: Last Filtered Query Date
+      description: In Filtered Range
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Day
+        name: Day
+        expr: "date ( [TS Query Start Time] )"
+        was_auto_generated: false
+      search_query: "max [formula_Day]"
+      answer_columns:
+      - name: Maximum Day
+      table:
+        table_columns:
+        - column_id: Maximum Day
+          show_headline: false
+        ordered_column_ids:
+        - Maximum Day
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Maximum Day
+        axis_configs:
+        - "y":
+          - Maximum Day
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"86cbf734-3405-48c3-8259-62cd1061691f\",\"columnProperty\": {}},{\"columnId\": \"7ab6c52c-be3c-441e-a21e-552e4a827d0a\",\"columnProperty\": {}},{\"columnId\": \"Maximum Day\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"eef0440a-4808-44de-85c9-ea2eea08be8c\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Maximum Day\"],\"isOpposite\": false}},{\"id\": \"8bba87de-c2b8-40f4-bf87-4e52d1da386a\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: f74d2374-9c14-43ec-bbd8-06dd757256e3
+    obj_id: LastFilteredQueryDate-f74d2374
+  - id: Viz_21
+    answer:
+      name: Monthly Active Users
+      description: In Filtered Range
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Unique Number of User ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Unique Number of User ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Unique Number of User ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}},{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"74fef19e-1a44-47a6-a205-6843790d5cd7\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"88294aca-484c-45b4-80d9-fae116cb365c\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Unique Number of User ID\",\"color\": \"#71A1F4\"}],\"systemSeriesColors\": [{\"serieName\": \"Unique Number of User ID\",\"color\": \"#FCC838\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 3313db6b-f5fa-42bf-9088-751aa1b82017
+    obj_id: MonthlyActiveUsers-3313db6b
+  - id: Viz_22
+    answer:
+      name: First Query Date
+      description: Overall
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Day
+        name: Day
+        expr: "date ( [TS Query Start Time] )"
+        was_auto_generated: false
+      search_query: "min [formula_Day]"
+      answer_columns:
+      - name: Minimum Day
+      table:
+        table_columns:
+        - column_id: Minimum Day
+          show_headline: false
+        ordered_column_ids:
+        - Minimum Day
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Minimum Day
+        axis_configs:
+        - "y":
+          - Minimum Day
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"e36e4af5-5e88-4b44-a70d-929af9915e77\",\"columnProperty\": {}},{\"columnId\": \"9b6a26c7-db0d-43af-b413-d06f83efef9b\",\"columnProperty\": {}},{\"columnId\": \"Minimum Day\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"a49918db-a07f-41da-bd96-6e73b5d68748\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Minimum Day\"],\"isOpposite\": false}},{\"id\": \"ae52a96f-1c63-49a3-bdf9-c5d68f34f773\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: f7296b6e-e0e9-442a-a989-2f6cc1692492
+    obj_id: FirstQueryDate-f7296b6e
+  - id: Viz_23
+    answer:
+      name: Last Query Date
+      description: Overall
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Day
+        name: Day
+        expr: "date ( [TS Query Start Time] )"
+        was_auto_generated: false
+      search_query: "max [formula_Day]"
+      answer_columns:
+      - name: Maximum Day
+      table:
+        table_columns:
+        - column_id: Maximum Day
+          show_headline: false
+        ordered_column_ids:
+        - Maximum Day
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Maximum Day
+        axis_configs:
+        - "y":
+          - Maximum Day
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"86cbf734-3405-48c3-8259-62cd1061691f\",\"columnProperty\": {}},{\"columnId\": \"7ab6c52c-be3c-441e-a21e-552e4a827d0a\",\"columnProperty\": {}},{\"columnId\": \"Maximum Day\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"eef0440a-4808-44de-85c9-ea2eea08be8c\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Maximum Day\"],\"isOpposite\": false}},{\"id\": \"8bba87de-c2b8-40f4-bf87-4e52d1da386a\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: e92380e4-d808-499d-9050-ed11eb66151e
+    obj_id: LastQueryDate-e92380e4
+  - id: Viz_24
+    answer:
+      name: Weekly Active Users
+      description: In Filtered Range
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [User ID] [TS Query Start Time].weekly"
+      answer_columns:
+      - name: Unique Number of User ID
+      - name: Week(TS Query Start Time)
+      table:
+        table_columns:
+        - column_id: Unique Number of User ID
+          show_headline: false
+        - column_id: Week(TS Query Start Time)
+          show_headline: false
+        ordered_column_ids:
+        - Week(TS Query Start Time)
+        - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Unique Number of User ID
+        - column_id: Week(TS Query Start Time)
+        axis_configs:
+        - x:
+          - Week(TS Query Start Time)
+          "y":
+          - Unique Number of User ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Unique Number of User ID\",\"columnProperty\": {}},{\"columnId\": \"Week(TS Query Start Time)\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"bede3995-8158-4d3c-b77b-2b39acf553ca\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of User ID\"],\"isOpposite\": false}},{\"id\": \"e80a6331-0ee8-47d8-a467-c67dae714fa4\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Week(TS Query Start Time)\"]}}],\"seriesColors\": [{\"serieName\": \"Unique Number of User ID\",\"color\": \"#71A1F4\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 6e462ed7-86f2-423e-ac2e-85a96fffd4d2
+    obj_id: WeeklyActiveUsers-6e462ed7
+  - id: Viz_25
+    answer:
+      name: Liveboard Object Volume
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [Object ID] [Object Type] = 'liveboard' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Unique Number of Object ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Unique Number of Object ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Unique Number of Object ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Unique Number of Object ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Unique Number of Object ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Unique Number of Object ID\",\"columnProperty\": {}},{\"columnId\": \"5053836e-78a2-4ea5-a5a2-813426d3a461\",\"columnProperty\": {}},{\"columnId\": \"8cd5ac8e-a363-4509-9996-e3ff9117ed21\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"f8fbc743-3537-4513-bac4-9f049615fad1\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of Object ID\"],\"isOpposite\": false}},{\"id\": \"073fd00d-2b50-4320-b736-eda7637a8e3e\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Unique Number of Object ID\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: f5bf9134-0077-4d2f-b54d-abe0749a12a2
+    obj_id: LiveboardObjectVolume-f5bf9134
+  - id: Viz_26
+    answer:
+      name: Answer Object Volume
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [Object ID] [Object Type] = 'answer' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Number of Object ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Number of Object ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Number of Object ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Number of Object ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Number of Object ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Number of Object ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Number of Object ID\",\"columnProperty\": {}},{\"columnId\": \"604098af-5e28-42fb-a24a-3317635b1d73\",\"columnProperty\": {}},{\"columnId\": \"f2a49c79-eb43-4322-8d77-72147779d234\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"eb400779-6b57-4ded-a4fe-06047374b700\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of Object ID\"],\"isOpposite\": false}},{\"id\": \"f6cf96f2-b279-4fc1-8e40-99d45edc92e0\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 9303f404-d657-4ab8-9b7c-2fbbb85f79f7
+    obj_id: AnswerObjectVolume-9303f404
+  - id: Viz_27
+    answer:
+      name: Search Query Volume
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [ThoughtSpot Query ID] [User Action] = 'search_data' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Number of ThoughtSpot Query ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Number of ThoughtSpot Query ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Number of ThoughtSpot Query ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}},{\"columnId\": \"3235e403-4ebd-4a89-9f34-9690851c7cab\",\"columnProperty\": {}},{\"columnId\": \"dc490196-0c57-4c24-b9fd-7964773033f5\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"a54db063-c8bb-4ced-bdb5-2a22e5f24bc6\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"e047dd57-1381-469c-a148-fd967740295c\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Number of ThoughtSpot Query ID\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 827854d4-266e-4e7a-b640-887cae8fdda3
+    obj_id: SearchQueryVolume-827854d4
+  - id: Viz_28
+    answer:
+      name: Spotter Query Volume
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [ThoughtSpot Query ID] [User Action] = 'spotter' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Unique Number of ThoughtSpot Query ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Unique Number of ThoughtSpot Query ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Unique Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Unique Number of ThoughtSpot Query ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Unique Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Unique Number of ThoughtSpot Query ID\",\"columnProperty\": {}},{\"columnId\": \"1dd67cc7-fdc8-4e4e-a85d-49db161bda3b\",\"columnProperty\": {}},{\"columnId\": \"039facab-322f-464f-97e3-cf678d59b87f\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"4e4b55d0-c817-4609-8701-f24364cc4983\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"20d50743-58d0-479e-a9a0-41d72a41e0a3\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 0e4755eb-385f-4ca7-8a18-7019f8558064
+    obj_id: SpotterQueryVolume-0e4755eb
+  - id: Viz_29
+    answer:
+      name: Top 20 Liveboards
+      description: By Usage and Number of Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [Impressions] [Object Name] [Object Type] = 'liveboard' [Object Name] != '{null}' top 20 [Active Users]"
+      answer_columns:
+      - name: Active Users
+      - name: Impressions
+      - name: Object Name
+      table:
+        table_columns:
+        - column_id: Active Users
+          show_headline: false
+        - column_id: Impressions
+          show_headline: false
+        - column_id: Object Name
+          show_headline: false
+        ordered_column_ids:
+        - Object Name
+        - Impressions
+        - Active Users
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: TREEMAP
+        chart_columns:
+        - column_id: Active Users
+        - column_id: Impressions
+        - column_id: Object Name
+        axis_configs:
+        - x:
+          - Object Name
+          "y":
+          - Active Users
+          size: Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Active Users\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Object Name\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Impressions\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"5fe6954b-6f01-4eb6-b922-2197fd3ab551\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Active Users\"],\"isOpposite\": false}},{\"id\": \"dc5aea16-bb5c-49a2-b73d-5a001428b13e\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Object Name\"]}}],\"systemSeriesColors\": [{\"serieName\": \"65adafef-b8ce-4ded-b63f-eef8f79a7342\",\"color\": \"#48D1E0\"},{\"serieName\": \"Active Users\",\"color\": \"#2E75F0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 9e07dba7-a54a-4ccf-8ae0-13727144e10b
+    obj_id: Top20Liveboards-9e07dba7
+  - id: Viz_30
+    answer:
+      name: Top 20 Answers
+      description: By Usage and Number of Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [Impressions] [Object Type] = 'answer' [Vizualization Name] top 20 [Active Users] [Vizualization Name] != [Vizualization Name].{null} [Vizualization Name].untitled"
+      answer_columns:
+      - name: Active Users
+      - name: Impressions
+      - name: Vizualization Name
+      table:
+        table_columns:
+        - column_id: Active Users
+          show_headline: false
+        - column_id: Impressions
+          show_headline: false
+        - column_id: Vizualization Name
+          show_headline: false
+        ordered_column_ids:
+        - Vizualization Name
+        - Impressions
+        - Active Users
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Vizualization Name\",\"columnProperty\": {}},{\"columnId\": \"Active Users\",\"columnProperty\": {}}]}"
+      chart:
+        type: TREEMAP
+        chart_columns:
+        - column_id: Active Users
+        - column_id: Impressions
+        - column_id: Vizualization Name
+        axis_configs:
+        - x:
+          - Vizualization Name
+          "y":
+          - Active Users
+          size: Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Vizualization Name\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Active Users\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Impressions\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"92180d78-8388-4eb4-9c04-270cd28883e9\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Active Users\"],\"isOpposite\": false}},{\"id\": \"9f4e9165-c06e-4e60-bf04-0f1858709970\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Vizualization Name\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 2ec33033-d7a9-4636-8ddb-146405648cca
+    obj_id: Top20Answers-2ec33033
+  - id: Viz_31
+    answer:
+      name: Data Exports
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [ThoughtSpot Query ID] [User Action] = 'download' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Number of ThoughtSpot Query ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          show_headline: false
+        - column_id: Number of ThoughtSpot Query ID
+          show_headline: false
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Number of ThoughtSpot Query ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}},{\"columnId\": \"adb27266-07a7-4c13-ba9b-8e4e5b4e01f3\",\"columnProperty\": {}},{\"columnId\": \"eb3682a0-a7c1-4f1f-9318-a6625fe87d77\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"a310edae-fc02-4afc-974f-7473ba3c6dea\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"ef339e25-ccc3-4898-9a08-c7819dfb5675\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 6811d976-76df-4e6f-a627-b96ee8e7e64b
+    obj_id: DataExports-6811d976
+  - id: Viz_32
+    answer:
+      name: Top 10 Answer Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "count [ThoughtSpot Query ID] [Object Type] = 'answer' top 10 [User]"
+      answer_columns:
+      - name: Number of ThoughtSpot Query ID
+      - name: User
+      table:
+        table_columns:
+        - column_id: Number of ThoughtSpot Query ID
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Number of ThoughtSpot Query ID
+        - column_id: User
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"570e5784-a069-4fd2-9076-28c68f33ac73\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"675bce25-0f71-40dc-80c1-1727689f1c9a\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: f728a592-2d9c-4cc4-812b-4ed1babc5239
+    obj_id: Top10AnswerUsers-f728a592
+  - id: Viz_33
+    answer:
+      name: Top 10 Spotter Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "total count [ThoughtSpot Query ID] [User Action] = 'spotter' top 10 [User]"
+      answer_columns:
+      - name: Number of ThoughtSpot Query ID
+      - name: User
+      table:
+        table_columns:
+        - column_id: Number of ThoughtSpot Query ID
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Number of ThoughtSpot Query ID
+        - column_id: User
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"97526fe1-4ff7-4a4a-9f97-b5fab9c03b0e\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"5364a8ee-fd11-47b6-ada4-8bf7b1fd3b47\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: ddddf34d-c6d6-41de-a7f4-c3b9565df6c8
+    obj_id: Top10SpotterUsers-ddddf34d
+  - id: Viz_34
+    answer:
+      name: Top 10 Ad-hoc Search Users
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "total count [ThoughtSpot Query ID] [User Action] = 'search_data' top 10 [User]"
+      answer_columns:
+      - name: Number of ThoughtSpot Query ID
+      - name: User
+      table:
+        table_columns:
+        - column_id: Number of ThoughtSpot Query ID
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - User
+        - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Number of ThoughtSpot Query ID
+        - column_id: User
+        axis_configs:
+        - x:
+          - User
+          "y":
+          - Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Number of ThoughtSpot Query ID\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"8bdb5b0f-bd51-49b5-a165-b49d82b32d24\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"79b26f4a-df68-465d-bc25-cc7dadbe5c75\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"User\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 6419eaa7-4845-49d8-9af9-0449059e34d5
+    obj_id: Top10Ad-hocSearchUsers-6419eaa7
+  - id: Viz_35
+    answer:
+      name: 50 Slowest Search Data Queries
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Query SQL] [User Action] = 'search_data' top 50 by [Query Latency (External)] [TS Query Start Time] [TS Query Start Time].detailed [User] [Query Status] sort by [TS Query Start Time] descending"
+      answer_columns:
+      - name: Average Query Latency (External)
+      - name: Query SQL
+      - name: Query Status
+      - name: TS Query Start Time
+        sort_info:
+          category: DEFAULT
+      - name: User
+      table:
+        table_columns:
+        - column_id: Average Query Latency (External)
+          show_headline: false
+        - column_id: Query SQL
+          show_headline: false
+        - column_id: Query Status
+          show_headline: false
+        - column_id: TS Query Start Time
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        ordered_column_ids:
+        - Query SQL
+        - TS Query Start Time
+        - User
+        - Query Status
+        - Average Query Latency (External)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"widthState\": [{\"columnId\": \"Query SQL\",\"width\": 849.0},{\"columnId\": \"TS Query Start Time\",\"width\": 191.48585510253906}],\"orderedColumnIds\": [\"TS Query Start Time\",\"User\",\"Query Status\",\"Average Query Latency (External)\",\"Query SQL\"],\"columnProperties\": [{\"columnId\": \"Query SQL\",\"columnProperty\": {}},{\"columnId\": \"TS Query Start Time\",\"columnProperty\": {}},{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Query Status\",\"columnProperty\": {}},{\"columnId\": \"Average Query Latency (External)\",\"columnProperty\": {}}]}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Average Query Latency (External)
+        - column_id: Query SQL
+        - column_id: Query Status
+        - column_id: TS Query Start Time
+        - column_id: User
+        axis_configs:
+        - x:
+          - TS Query Start Time
+          "y":
+          - Average Query Latency (External)
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Query Status\",\"columnProperty\": {}},{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"Average Query Latency (External)\",\"columnProperty\": {}},{\"columnId\": \"TS Query Start Time\",\"columnProperty\": {}},{\"columnId\": \"Query SQL\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"f19973cd-1574-414c-b927-b66af84826c8\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Average Query Latency (External)\"],\"isOpposite\": false}},{\"id\": \"e5c44840-0ac1-42d3-bd79-418422673c87\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"TS Query Start Time\"]}}]}"
+      display_mode: TABLE_MODE
+    viz_guid: bd4835ad-5aa3-46b0-9a9f-6eb7d1607689
+    obj_id: 50SlowestSearchDataQueries-bd4835ad
+  - id: Viz_36
+    answer:
+      name: Analyst Studio Query Volume
+      description: Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "unique count [ThoughtSpot Query ID] [User Action] = 'scheduled' [User Action] = 'adhoc' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Unique Number of ThoughtSpot Query ID
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          headline_aggregation: MIN-MAX
+        - column_id: Unique Number of ThoughtSpot Query ID
+          headline_aggregation: AVERAGE
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Unique Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Unique Number of ThoughtSpot Query ID\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Unique Number of ThoughtSpot Query ID
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Unique Number of ThoughtSpot Query ID
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Unique Number of ThoughtSpot Query ID\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"e220fd75-bb76-4402-8c80-31f84888faea\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Unique Number of ThoughtSpot Query ID\"],\"isOpposite\": false}},{\"id\": \"761a4d97-421b-459d-86d6-0e505c8d259d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: c853e752-65ae-4877-aafe-192fb8dbb488
+    obj_id: AnalystStudioQueryVolume-c853e752
+  - id: Viz_37
+    answer:
+      name: Total Credits
+      description: Overall Usage
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Credits]"
+      answer_columns:
+      - name: Total Credits
+      table:
+        table_columns:
+        - column_id: Total Credits
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Total Credits
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Total Credits\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Total Credits
+        axis_configs:
+        - "y":
+          - Total Credits
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Total Credits\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"8904b1fc-c84f-4cee-b29a-8f5ced182dc8\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Credits\"],\"isOpposite\": false}},{\"id\": \"7a2a1946-7aea-4af2-a33f-34164c46f458\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 279453d1-2487-4c69-9e0c-23d540012463
+    obj_id: TotalCredits-279453d1
+  - id: Viz_38
+    answer:
+      name: Analyst Studio - Overall
+      description: Credits Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Credits] [DB Auth Type] = 'analyst studio' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Total Credits
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Credits
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Total Credits
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Total Credits
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Total Credits
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"69196f12-26db-4207-9d80-c3dfbf93b8aa\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Credits\"],\"isOpposite\": false}},{\"id\": \"345a5b62-b4f0-4848-947c-92e85bdff57f\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 07b36510-8b4b-4b78-93b9-bcdd9a857e5f
+    obj_id: AnalystStudio-Overall-07b36510
+  - id: Viz_39
+    answer:
+      name: Analyst Studio - Dataset Refresh
+      description: Credits Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Credits] [DB Auth Type] = 'analyst studio' [User Action] = 'scheduled' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Total Credits
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Credits
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Total Credits
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Total Credits
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Total Credits
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"fbb62cd4-8711-4fd4-8989-a5d6647c821d\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Credits\"],\"isOpposite\": false}},{\"id\": \"e76b59fc-8edf-4456-a43e-3a44525a14ec\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 0e71d4c4-66ed-4263-9cda-d2333bfdc0af
+    obj_id: AnalystStudio-DatasetRefresh-0e71d4c4
+  - id: Viz_40
+    answer:
+      name: Analyst Studio - Adhoc
+      description: Credits Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Credits] [DB Auth Type] = 'analyst studio' [User Action] = 'adhoc' [TS Query Start Time].monthly"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Total Credits
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Credits
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Total Credits
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}]}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Total Credits
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Total Credits
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"d1ce2da5-3986-4f03-883c-c6c8fa18cad5\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Credits\"],\"isOpposite\": false}},{\"id\": \"ab34073e-5333-4b76-94f5-ec2e3907c25c\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 7f221617-5659-4249-95e8-1c746a015bbf
+    obj_id: AnalystStudio-Adhoc-7f221617
+  - id: Viz_41
+    answer:
+      name: Top 10 Group Champions
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      formulas:
+      - id: formula_Leaderboard Rank
+        name: Leaderboard Rank
+        expr: "rank ( [formula_Leaderboard Score] , 'desc' )"
+        properties:
+          column_type: ATTRIBUTE
+        was_auto_generated: false
+      - id: formula_Leaderboard Score
+        name: Leaderboard Score
+        expr: "0 + ( [formula_Searches (5x)] * 5 ) + ( [formula_Answers (3x)] * 3 ) + ( [formula_Liveboards (1x)] * 1 ) + ( [formula_Data exports (-5x)] * - 5 ) + ( [formula_Spotter (6x)] * 6 ) + ( [formula_Drill Down (2x)] * 2 ) + ( [formula_KPI Monitor (2x)] * 2 )"
+        was_auto_generated: false
+      - id: formula_Answers (3x)
+        name: Answers (3x)
+        expr: "unique_count_if ( [Object Type] = 'answer' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Data exports (-5x)
+        name: Data exports (-5x)
+        expr: "unique_count_if ( [User Action] = 'download' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Drill Down (2x)
+        name: Drill Down (2x)
+        expr: "unique_count_if ( [User Action] = 'drill_down' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_KPI Monitor (2x)
+        name: KPI Monitor (2x)
+        expr: "unique_count_if ( [User Action] = 'kpi_monitor' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Liveboards (1x)
+        name: Liveboards (1x)
+        expr: "unique_count_if ( [Object Type] = 'liveboard' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Searches (5x)
+        name: Searches (5x)
+        expr: "unique_count_if ( [User Action] = 'search_data' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      - id: formula_Spotter (6x)
+        name: Spotter (6x)
+        expr: "unique_count_if ( [User Action] = 'spotter' , [ThoughtSpot Query ID] )"
+        was_auto_generated: false
+      search_query: "[Group] top 10 [formula_Leaderboard Score] [TS Query Start Time] = 'last 180 days'"
+      answer_columns:
+      - name: Group
+      - name: Leaderboard Score
+      table:
+        table_columns:
+        - column_id: Group
+          show_headline: false
+        - column_id: Leaderboard Score
+          show_headline: false
+        ordered_column_ids:
+        - Group
+        - Leaderboard Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_BAR
+        chart_columns:
+        - column_id: Group
+        - column_id: Leaderboard Score
+        axis_configs:
+        - x:
+          - Group
+          "y":
+          - Leaderboard Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {\"xGridlineEnabled\": false,\"yGridlineEnabled\": false},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}},\"showStackedLabels\": true,\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Group\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Leaderboard Score\",\"columnProperty\": {\"dataLabels\": true}}],\"axisProperties\": [{\"id\": \"c7af4374-e4c0-4709-8476-70a8adc7a9c4\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Leaderboard Score\"],\"isOpposite\": false}},{\"id\": \"68fab24b-390f-435d-af7b-9fc804f02fb2\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Group\"]}}],\"seriesColors\": [{\"serieName\": \"0717f82b-d46a-4bde-ac41-2c025ce80948\",\"color\": \"#747E8C\"},{\"serieName\": \"7e9e873d-7491-4e89-abc7-499952952b46\",\"color\": \"#FCC838\"},{\"serieName\": \"c73ba3db-7b98-4ee2-9e7c-4b9b65552a37\",\"color\": \"#48D1E0\"},{\"serieName\": \"f11301b7-373a-4ab1-abb1-08a3d90236c3\",\"color\": \"#2E75F0\"},{\"serieName\": \"Leaderboard Score\",\"color\": \"#56D3A8\"}],\"systemSeriesColors\": [{\"serieName\": \"0717f82b-d46a-4bde-ac41-2c025ce80948\",\"color\": \"#747E8C\"},{\"serieName\": \"7e9e873d-7491-4e89-abc7-499952952b46\",\"color\": \"#FCC838\"},{\"serieName\": \"c73ba3db-7b98-4ee2-9e7c-4b9b65552a37\",\"color\": \"#48D1E0\"},{\"serieName\": \"f11301b7-373a-4ab1-abb1-08a3d90236c3\",\"color\": \"#2E75F0\"},{\"serieName\": \"Leaderboard Score\",\"color\": \"#06BF7F\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: 23a37c1d-8311-49c3-a507-241a1c4d70b0
+    obj_id: Top10GroupChampions-23a37c1d
+  - id: Viz_42
+    answer:
+      name: Most Popular Data Model
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "top 1 by sum [Actions] max [Model] [TS Query Start Time] = 'year to date'"
+      answer_columns:
+      - name: Actions
+      - name: Maximum Model
+      table:
+        table_columns:
+        - column_id: Actions
+          show_headline: false
+        - column_id: Maximum Model
+          show_headline: false
+        ordered_column_ids:
+        - Maximum Model
+        - Actions
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Actions
+        - column_id: Maximum Model
+        axis_configs:
+        - "y":
+          - Maximum Model
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"b75dd3bc-7852-46df-9f51-0d1da95541cc\",\"columnProperty\": {}},{\"columnId\": \"6cf941f1-670f-48aa-8d7c-c74f4c397ab5\",\"columnProperty\": {}},{\"columnId\": \"Actions\",\"columnProperty\": {}},{\"columnId\": \"Maximum Model\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"4876f650-9d8e-4fd2-8d06-2b102f6b17c6\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Maximum Model\"],\"isOpposite\": false}},{\"id\": \"84636289-98e4-4a05-8c85-3b5206d21d74\",\"properties\": {\"axisType\": \"X\"}}],\"systemSeriesColors\": [{\"serieName\": \"Actions\",\"color\": \"#48D1E0\"}]}"
+      display_mode: CHART_MODE
+    viz_guid: c07a2f77-dc25-412c-a3ba-db0d9f824965
+    obj_id: MostPopularDataModel-c07a2f77
+  - id: Viz_43
+    answer:
+      name: Group Breakdown
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Group] [User] [User Action] [Impressions] [TS Query Start Time] = 'year to date'"
+      answer_columns:
+      - name: Group
+      - name: Impressions
+      - name: User
+      - name: User Action
+      table:
+        table_columns:
+        - column_id: Group
+          show_headline: false
+        - column_id: Impressions
+          show_headline: false
+        - column_id: User
+          show_headline: false
+        - column_id: User Action
+          show_headline: false
+        ordered_column_ids:
+        - Group
+        - User
+        - User Action
+        - Impressions
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: PIVOT_TABLE
+        chart_columns:
+        - column_id: Group
+        - column_id: Impressions
+        - column_id: Measure names
+          type: MEASURE_NAMES
+        - column_id: Measure values
+          type: MEASURE_VALUES
+        - column_id: User
+        - column_id: User Action
+        axis_configs:
+        - x:
+          - Group
+          - User
+          "y":
+          - Measure values
+          color:
+          - User Action
+          - Measure names
+          measure_values:
+          - Impressions
+        - x:
+          - Group
+          "y":
+          - Measure values
+          color:
+          - User Action
+          measure_values:
+          - Impressions
+        - x:
+          - Group
+          "y":
+          - Measure values
+          color:
+          - User Action
+          - Measure names
+          measure_values:
+          - Impressions
+        - x:
+          - Group
+          - User
+          "y":
+          - Measure values
+          color:
+          - User Action
+          measure_values:
+          - Impressions
+        - x:
+          - Group
+          "y":
+          - Measure values
+          measure_values:
+          - Impressions
+        - x:
+          - Group
+          - User
+          "y":
+          - Measure values
+          measure_values:
+          - Impressions
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotState\": {\"fields\": [{\"dataField\": \"User Action\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Measure names\",\"sortBy\": \"value\",\"sortBySummaryField\": \"Measure names\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"column\"},{\"dataField\": \"Group\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"},{\"dataField\": \"User\",\"sortBy\": \"value\",\"sortBySummaryField\": \"\",\"sortOrder\": \"\",\"expanded\": true,\"area\": \"row\"}]},\"isHeatmapOverlayed\": true,\"isStackedAsPercent\": false,\"pivotSummariesState\": {\"showRowGrandTotals\": false},\"showPivotSummaryPrior\": \"BOTH\"}},\"columnProperties\": [{\"columnId\": \"Group\",\"columnProperty\": {}},{\"columnId\": \"User\",\"columnProperty\": {}},{\"columnId\": \"User Action\",\"columnProperty\": {}},{\"columnId\": \"Impressions\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"bb56c44f-f063-485e-8de6-5cae65cf52bf\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Impressions\"],\"isOpposite\": false}},{\"id\": \"68de3e46-1732-40ba-bbb2-65345a8e208d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Group\",\"User\"]}}]}"
+        custom_visual_props: "{\"clientState\":\"{\\\"version\\\":1,\\\"columnWidths\\\":{\\\"rows\\\":{\\\"widths\\\":[{\\\"target\\\":[{\\\"field\\\":\\\"Group\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":204},{\\\"target\\\":[{\\\"field\\\":\\\"Group\\\",\\\"sourceType\\\":\\\"normal\\\"},{\\\"field\\\":\\\"User\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":150}],\\\"fields\\\":[\\\"Group\\\",\\\"User\\\"]},\\\"columns\\\":{\\\"widths\\\":[{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"ANSWER_VIEW\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":145.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"DRILL_DOWN\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":138.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"EXPLORE\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":122.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"GET_FILTER_VALUES\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":150.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"LIVEBOARD_EDIT\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":136.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"LIVEBOARD_VIEW\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":139.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"ROW_COUNT_STATS\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":136.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"SAGE_SAMPLING\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":120.5},{\\\"target\\\":[{\\\"field\\\":\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"value\\\":\\\"SEARCH_DATA\\\",\\\"sourceType\\\":\\\"normal\\\"}],\\\"width\\\":134.5}],\\\"fields\\\":[\\\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\\\",\\\"Measure names\\\"]}},\\\"expandCollapse\\\":{\\\"rows\\\":{\\\"state\\\":[],\\\"fields\\\":null},\\\"columns\\\":{\\\"state\\\":[],\\\"fields\\\":null}},\\\"pagination\\\":{\\\"currentPageIdx\\\":1,\\\"fields\\\":null},\\\"sort\\\":{\\\"rows\\\":{},\\\"columns\\\":{},\\\"axis\\\":{}}}\",\"columnVisualProps\":{\"Group\":{\"column-sort\":{\"column-sort-type\":\"Alphanumeric\"}},\"User\":{\"column-sort\":{\"column-sort-type\":\"Alphanumeric\"}},\"6cfbaf08-b860-4108-ada2-7fb433f9b177 Action\":{\"column-sort\":{\"column-sort-type\":\"Alphanumeric\"}},\"Impressions\":{\"column-color\":\"#2E75F0\"}},\"totals-summary\":{\"show-grand-totals\":{\"show-row-grand-totals\":false,\"show-column-grand-totals\":false},\"show-sub-totals\":{\"show-row-sub-totals\":false,\"show-column-sub-totals\":false},\"totals-position\":\"End\"},\"display\":{\"values\":{\"values-display-format\":\"No calculation\"},\"heatmap-mode-section\":{\"heatmap-mode-enable\":true,\"includeTotalDomain\":true,\"heatmap-mode-radio\":\"Background\"},\"legend\":{\"show-legend\":false,\"position\":\"Right\"},\"pagination\":{\"pagination-enable\":true,\"pagination-pagesize\":20}},\"global-tooltip\":{\"show-tooltip\":true,\"tooltip-background-color\":\"#303540\",\"tooltip-border-color\":\"#303540\",\"tooltip-border-width\":\"0\",\"tooltip-opacity\":\"90\",\"tooltip-column-name\":{\"tooltip-column-name-color\":\"#ffffff\",\"tooltip-column-name-font-size\":\"11\",\"tooltip-column-name-font-bold\":false,\"tooltip-column-name-font-underline\":false,\"tooltip-column-name-font-italic\":false},\"tooltip-column-value\":{\"tooltip-column-value-color\":\"#ffffff\",\"tooltip-column-value-font-size\":\"11\",\"tooltip-column-value-font-bold\":false,\"tooltip-column-value-font-underline\":false,\"tooltip-column-value-font-italic\":false}}}"
+      display_mode: CHART_MODE
+    viz_guid: 4a0c8fce-f216-43b4-ba0e-31cf197aecb9
+    obj_id: GroupBreakdown-4a0c8fce
+  - id: Viz_44
+    answer:
+      name: Provisioned Users
+      tables:
+      - id: Provisioned Users
+        name: Provisioned Users
+        obj_id: ProvisionedUsers-06fced91
+      search_query: "[Provisioned users]"
+      answer_columns:
+      - name: Provisioned users
+      table:
+        table_columns:
+        - column_id: Provisioned users
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Provisioned users
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Provisioned users
+        axis_configs:
+        - "y":
+          - Provisioned users
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\"}},\"columnProperties\": [{\"columnId\": \"Provisioned users\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"0731e96c-252c-4c40-9c76-db4dd73be746\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Provisioned users\"],\"isOpposite\": false}},{\"id\": \"f0c9aa01-2224-42ee-b95d-1d2b54cd9aca\",\"properties\": {\"axisType\": \"X\"}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 960b87f9-0c7a-493d-8420-5e769b18fe07
+    obj_id: ProvisionedUsers-960b87f9
+  - id: Viz_45
+    answer:
+      name: Spotter - Credit Usage
+      description: Credits Per Month
+      tables:
+      - id: "TS: AI and BI Stats"
+        name: "TS: AI and BI Stats"
+        obj_id: TSAIandBIStats-8ca8f010
+      search_query: "[Credits] [User Action] = 'spotter' [TS Query Start Time].monthly [TS Query Start Time] = 'last 180 days' [User] != '{empty}...{null}'"
+      answer_columns:
+      - name: Month(TS Query Start Time)
+      - name: Total Credits
+      table:
+        table_columns:
+        - column_id: Month(TS Query Start Time)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Credits
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(TS Query Start Time)
+        - Total Credits
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(TS Query Start Time)
+        - column_id: Total Credits
+        axis_configs:
+        - x:
+          - Month(TS Query Start Time)
+          "y":
+          - Total Credits
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"chartSpecific\": {\"pivotSummariesState\": {}}},\"columnProperties\": [{\"columnId\": \"Month(TS Query Start Time)\",\"columnProperty\": {}},{\"columnId\": \"Total Credits\",\"columnProperty\": {}},{\"columnId\": \"Measure names\",\"columnProperty\": {}},{\"columnId\": \"Measure values\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"5ba45c64-f49e-4f45-b6a7-e849ac7a8544\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Credits\"],\"isOpposite\": false}},{\"id\": \"a78e2c57-142e-4b38-b20f-6cde33bbb20d\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(TS Query Start Time)\"]}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 2a1d6b7e-9d4a-4078-8aa5-bcea0326fa59
+    obj_id: Spotter-CreditUsage-2a1d6b7e
+  - id: Viz_46
+    answer:
+      name: Account Entitlement
+      tables:
+      - id: "TS: Entitlement Tracking"
+        name: "TS: Entitlement Tracking"
+        obj_id: TSEntitlementTracking-1899921b
+      search_query: "[Account Name] [Cluster Type] [Pricing Type] [Product Code] [Product Offering] [Opportunity Id] [Quantity Purchased] [Quantity Consumed]"
+      answer_columns:
+      - name: Account Name
+      - name: Cluster Type
+      - name: Opportunity Id
+      - name: Pricing Type
+      - name: Product Code
+      - name: Product Offering
+      - name: Total Quantity Consumed
+      - name: Total Quantity Purchased
+      table:
+        table_columns:
+        - column_id: Account Name
+          show_headline: false
+        - column_id: Cluster Type
+          show_headline: false
+        - column_id: Opportunity Id
+          show_headline: false
+        - column_id: Pricing Type
+          show_headline: false
+        - column_id: Product Code
+          show_headline: false
+        - column_id: Product Offering
+          show_headline: false
+        - column_id: Total Quantity Consumed
+          show_headline: false
+        - column_id: Total Quantity Purchased
+          show_headline: false
+        ordered_column_ids:
+        - Account Name
+        - Cluster Type
+        - Pricing Type
+        - Product Code
+        - Product Offering
+        - Opportunity Id
+        - Total Quantity Purchased
+        - Total Quantity Consumed
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"widthState\": [{\"columnId\": \"Account Name\",\"width\": 232.0},{\"columnId\": \"Cluster Type\",\"width\": 125.51690673828125},{\"columnId\": \"Pricing Type\",\"width\": 182.20713806152344},{\"columnId\": \"Product Code\",\"width\": 208.0},{\"columnId\": \"Product Offering\",\"width\": 154.500732421875},{\"columnId\": \"Opportunity Id\",\"width\": 193.0},{\"columnId\": \"Total Quantity Consumed\",\"width\": 198.0},{\"columnId\": \"Total Quantity Purchased\",\"width\": 204.0}],\"wrapTableHeader\": true,\"orderedColumnIds\": [\"Account Name\",\"Cluster Type\",\"Pricing Type\",\"Product Code\",\"Product Offering\",\"Opportunity Id\",\"Total Quantity Purchased\",\"Total Quantity Consumed\"],\"columnProperties\": [{\"columnId\": \"Account Name\",\"columnProperty\": {}},{\"columnId\": \"Cluster Type\",\"columnProperty\": {}},{\"columnId\": \"Pricing Type\",\"columnProperty\": {}},{\"columnId\": \"Product Code\",\"columnProperty\": {}},{\"columnId\": \"Product Offering\",\"columnProperty\": {}},{\"columnId\": \"Opportunity Id\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Purchased\",\"columnProperty\": {}},{\"columnId\": \"Total Quantity Consumed\",\"columnProperty\": {}}]}"
+      chart:
+        type: ADVANCED_PIVOT_TABLE
+        chart_columns:
+        - column_id: Account Name
+        - column_id: Cluster Type
+        - column_id: Opportunity Id
+        - column_id: Pricing Type
+        - column_id: Product Code
+        - column_id: Product Offering
+        - column_id: Total Quantity Consumed
+        - column_id: Total Quantity Purchased
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"},\"kpiDisplayProperties\": {\"showChange\": true,\"showChangeAs\": \"PERCENT\",\"changeInterpretation\": \"UPWARD_IS_GOOD\",\"linkChangeColorsWithAnomaly\": true}},\"columnProperties\": [{\"columnId\": \"Account Name\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Cluster Type\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Pricing Type\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Product Code\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Product Offering\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Opportunity Id\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total Quantity Purchased\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Total Quantity Consumed\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure names\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}},{\"columnId\": \"Measure values\",\"columnProperty\": {\"kpiColumnProperties\": {\"showAbbreviatedPreviousDate\": false,\"abbreviatedPreviousDate\": \"\",\"handleNullData\": \"ZERO\",\"showSparkline\": true,\"showComparisonDate\": true,\"showCurrentDateLabel\": true,\"showPreviousDateLabel\": true,\"showPreviousValue\": true}}}],\"axisProperties\": [{\"id\": \"4c87e130-e5d8-411b-b9e8-a1de665f1413\",\"properties\": {\"axisType\": \"X\"}}]}"
+        custom_visual_props: "{}"
+        viz_style: "{}"
+      display_mode: TABLE_MODE
+      dynamic_name: Account Entitlement
+    viz_guid: 8c66d7be-a70a-4c35-83b2-22747a1b8b41
+    obj_id: AccountEntitlement-8c66d7be
+  filters:
+  - column:
+    - "TS: AI and BI Stats::TS Query Start Time"
+    excluded_visualizations:
+    - Viz_6
+    - Viz_1
+    - Viz_4
+    - Viz_3
+    - Viz_2
+    - Viz_22
+    - Viz_23
+    - Viz_44
+    is_mandatory: false
+    date_filter:
+      type: LAST_N_PERIOD
+      number: 180
+      oper: =
+      date_period: DAY
+    display_name: ""
+  - column:
+    - "TS: AI and BI Stats::Org"
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
+    - "TS: AI and BI Stats::User"
+    oper: not in
+    values:
+    - "{null}"
+    - "{Empty}"
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
+    - "TS: AI and BI Stats::Group"
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
+    - "TS: AI and BI Stats::Is Billable"
+    oper: in
+    values:
+    - "true"
+    excluded_visualizations:
+    - Viz_44
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  layout:
+    tabs:
+    - name: Overview
+      description: ""
+      tiles:
+      - visualization_id: Viz_1
+        x: 4
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_2
+        x: 10
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_3
+        x: 8
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_4
+        x: 6
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_5
+        x: 6
+        "y": 2
+        height: 4
+        width: 6
+      - visualization_id: Viz_6
+        x: 2
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_7
+        x: 0
+        "y": 10
+        height: 8
+        width: 4
+      - visualization_id: Viz_21
+        x: 3
+        "y": 2
+        height: 4
+        width: 3
+      - visualization_id: Viz_24
+        x: 0
+        "y": 2
+        height: 4
+        width: 3
+      - visualization_id: Viz_25
+        x: 0
+        "y": 6
+        height: 4
+        width: 2
+      - visualization_id: Viz_26
+        x: 2
+        "y": 6
+        height: 4
+        width: 2
+      - visualization_id: Viz_27
+        x: 4
+        "y": 6
+        height: 4
+        width: 2
+      - visualization_id: Viz_28
+        x: 6
+        "y": 6
+        height: 4
+        width: 3
+      - visualization_id: Viz_29
+        x: 4
+        "y": 10
+        height: 8
+        width: 4
+      - visualization_id: Viz_30
+        x: 8
+        "y": 10
+        height: 8
+        width: 4
+      - visualization_id: Viz_36
+        x: 9
+        "y": 6
+        height: 4
+        width: 3
+      - visualization_id: Viz_44
+        x: 0
+        "y": 0
+        height: 2
+        width: 2
+      id: 7fad5747-d196-4406-95cb-14ed223394be
+    - name: Adoption
+      description: ""
+      tiles:
+      - visualization_id: Viz_8
+        x: 0
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_9
+        x: 6
+        "y": 0
+        height: 4
+        width: 6
+      - visualization_id: Viz_10
+        x: 0
+        "y": 4
+        height: 4
+        width: 6
+      - visualization_id: Viz_11
+        x: 0
+        "y": 12
+        height: 8
+        width: 12
+      - visualization_id: Viz_31
+        x: 3
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_32
+        x: 6
+        "y": 4
+        height: 4
+        width: 6
+      - visualization_id: Viz_33
+        x: 0
+        "y": 8
+        height: 4
+        width: 6
+      - visualization_id: Viz_34
+        x: 6
+        "y": 8
+        height: 4
+        width: 6
+      id: 911bd643-acaf-46f8-b8ec-ea4541a67cf6
+    - name: Credit Consumption
+      description: ""
+      tiles:
+      - visualization_id: Viz_37
+        x: 0
+        "y": 0
+        height: 3
+        width: 6
+      - visualization_id: Viz_38
+        x: 6
+        "y": 0
+        height: 3
+        width: 6
+      - visualization_id: Viz_39
+        x: 6
+        "y": 3
+        height: 4
+        width: 3
+      - visualization_id: Viz_40
+        x: 9
+        "y": 3
+        height: 4
+        width: 3
+      - visualization_id: Viz_45
+        x: 0
+        "y": 3
+        height: 4
+        width: 6
+      id: f498ad73-6219-41ed-ac5a-2e63269533f8
+    - name: Groups
+      description: ""
+      tiles:
+      - visualization_id: Viz_41
+        x: 0
+        "y": 0
+        height: 5
+        width: 9
+      - visualization_id: Viz_42
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_43
+        x: 0
+        "y": 5
+        height: 6
+        width: 12
+      id: 0d9e21a6-1357-4a43-93d8-e5ff036b8dc0
+    - name: Performance
+      description: ""
+      tiles:
+      - visualization_id: Viz_13
+        x: 0
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_14
+        x: 9
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_15
+        x: 6
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_16
+        x: 3
+        "y": 0
+        height: 4
+        width: 3
+      - visualization_id: Viz_17
+        x: 0
+        "y": 4
+        height: 6
+        width: 12
+      - visualization_id: Viz_35
+        x: 0
+        "y": 10
+        height: 8
+        width: 12
+      id: 965cc886-1821-4e07-91ac-ee19dd82377e
+    - name: Productivity
+      description: ""
+      tiles:
+      - visualization_id: Viz_12
+        x: 0
+        "y": 0
+        height: 7
+        width: 12
+      id: 7502c2cd-3d83-4ee5-9adb-3bc1e2989090
+    - name: Entitlement
+      description: ""
+      tiles:
+      - visualization_id: Viz_46
+        x: 0
+        "y": 0
+        height: 8
+        width: 12
+      id: 2dfd1191-c33f-4f14-a7f3-cdee20b336d8
+    - name: Appendix
+      description: ""
+      tiles:
+      - visualization_id: Viz_18
+        x: 4
+        "y": 0
+        height: 5
+        width: 8
+      - visualization_id: Viz_19
+        x: 0
+        "y": 2
+        height: 3
+        width: 2
+      - visualization_id: Viz_20
+        x: 2
+        "y": 2
+        height: 3
+        width: 2
+      - visualization_id: Viz_22
+        x: 0
+        "y": 0
+        height: 2
+        width: 2
+      - visualization_id: Viz_23
+        x: 2
+        "y": 0
+        height: 2
+        width: 2
+      id: 6275b79d-773a-4ca3-8edc-67d74d7130c9
+  parameter_overrides:
+  - key: 511bed7e-da3f-4be0-a50d-6c0677796052
+    value:
+      name: "TS: AI and BI Stats::Time Saved per activity ( in mins )"
+  ordered_chips:
+  - name: "TS: AI and BI Stats::Org"
+    type: FILTER
+  - name: "TS: AI and BI Stats::User"
+    type: FILTER
+  - name: "TS: AI and BI Stats::TS Query Start Time"
+    type: FILTER
+  - name: "TS: AI and BI Stats::Time Saved per activity ( in mins )"
+    type: PARAMETER
+  - name: "TS: AI and BI Stats::Group"
+    type: FILTER
+  - name: "TS: AI and BI Stats::Is Billable"
+    type: FILTER
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_A
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "false"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
